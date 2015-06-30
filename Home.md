@@ -23,10 +23,10 @@ its web site at http://prooftoys.org/.
 For more information on Church's simple type theory one source
 is the [Type Theory](http://en.wikipedia.org/wiki/Type_theory) article
 in Wikipedia.  
-[http://plato.stanford.edu/entries/type-theory-church/#ForBasEqu This description] 
+[This description](http://plato.stanford.edu/entries/type-theory-church/#ForBasEqu)
 of Andrews' formulation of type theory has more technical detail.
 
-The theorem provers [http://gtps.math.cmu.edu/tps.html TPS and ETPS] are based
+The theorem provers [TPS and ETPS](http://gtps.math.cmu.edu/tps.html) are based
 on the same logic, and the 
 [HOL family](http://en.wikipedia.org/wiki/HOL_theorem_prover) of theorem provers
 are also based on simple type theory.
