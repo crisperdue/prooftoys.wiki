@@ -47,15 +47,16 @@ Literals of course have predefined values and cannot be defined by users.
 
 Names of the boolean operators favor programming language practice over mathematical logic, with &and | for _and_ and _or_.  The infix operators in order of increasing precedence are:
 
-|| *Symbol* || *Display* || *Typical usage* ||
-|| `==` || ⇔ || Logical equivalence.  Note: currently same as = but lower precedence ||
-|| `==>` || ⇒ || implication ||
-|| `=, !=` || =, ≠ || equality and its negation ||
-|| `|` || `|` || or ||
-|| `&` || & || and ||
-|| `<, <=, >, >=` || <, ≤, >, ≥ || inequality operators ||
-|| `+, -` || +, - || add and subtract ||
-|| `*, /` || ⋅, / || multiply and divide ||
+| *Symbol* | *Display* | *Typical usage* 
+|----------|-----------|----------------
+| `==` | ⇔ | Logical equivalence.  Note: currently same as = but lower precedence
+| `==>` | ⇒ | implication
+| `=, !=` | =, ≠ | equality and its negation
+| `|` | `|` | or
+| `&` | & | and
+| `<, <=, >, >=` | <, ≤, >, ≥ | inequality operators
+| `+, -` | +, - | add and subtract
+| `*, /` | ⋅, / | multiply and divide
 
 Negation and reciprocal are represented by `neg` and `recip`. The predicate `R` is true
 for just the real numbers.
