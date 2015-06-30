@@ -15,8 +15,11 @@ a handful of axioms and inference rules.
 The software is designed to be highly interactive and delivered to users
 through the Web, so they can play with it instantly.
 
-The main application using jLogic is the Prooftoys application, which has
-its web site at http://prooftoys.org/.
+Prooftoys has a web site with pages for interacting with it
+at http://prooftoys.org/.
+
+[Mathtoys](http://mathtoys.org) is an interface to Prooftoys tuned for
+working high school algebra problems.
 
 ## Links
 
