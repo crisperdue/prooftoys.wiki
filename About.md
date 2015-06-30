@@ -1,7 +1,8 @@
 
 ## About Prooftoys
 
-Prooftoys is a visual proof assistant based on [Alonzo Church's 
+Prooftoys is the engine behind [Mathtoys](http://mathtoys.org).  It is a 
+visual proof assistant based on [Alonzo Church's 
 simple type theory](http://plato.stanford.edu/entries/type-theory-church/)
 as developed by 
 [Peter Andrews](http://gtps.math.cmu.edu/andrews.html)
