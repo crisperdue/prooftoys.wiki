@@ -14,25 +14,28 @@ and never part of any variable, constant, or operator name.
 
 ## Variables and constants
 
-A variable name is a single letter optionally followed by any number of underscores or digits. Alternatively any identifier beginning with an underscore ("`_`") is also a variable name.  The identifiers `T`, `F`, `R`, and `e` however are reserved for names of commonly-used constants.
-
-
-An underscore or letter optionally followed by any number of letters, digits, and underscores
+A letter optionally followed by any number of letters, digits, and underscores
 is an identifier.
 
-For example `a`, `b`, `x`, `P`, `PI`, `y0`,  `sin`, `_sin`, and `_log10` are identifiers.
+For example `a`, `b`, `x`, `x_1`, `P`, `PI`, `y0`,  `sin`, and `log10` are identifiers.
 
-Sequences of characters that are not whitespace, not reserved as shown above, and not letters,
-digits, or underscores are operator names.
+A variable name is a single letter optionally followed by an underscore and one or more digits. 
+The identifiers `T`, `F`, `R`, and `e` however are reserved for names of commonly-used constants.
+
+For example `a`, `b`, `x`, `x_1`, and `P` are variable names, but `PI`, `y0`,
+`sin`, and `log10` are not.
 
 Only variable names are allowed as the bound variable in a function literal, and substitution can only be applied to variables, not constants.
 
 Any identifier that is not a variable name is a constant name. Also, any sequence of graphic characters other than alphabetics, numerics, underscores, dollar signs, parentheses, braces, brackets,
 single- and double-quotation marks, backquotes, colons, semicolons, commas and dots is a constant name.
 
-All of `R`,  `pi`, `sin`, `log10`, `>=`, and `-->` are constant names, but `X` is a variable name.
+Sequences of characters that are not whitespace, not reserved as shown above, and not letters,
+digits, or underscores are operator names.  All operator names are constant names.
 
-Only named constants can have definitions.
+All of `R`,  `pi`, `sin`, `log10`, `>=`, and `-->` are constant names.
+
+Only constants can have definitions.
 
 **Numeric literals.** Prooftoys treats the usual numeric literals as representing real numbers.  Currently
 only integer literals are supported.  An expression such as `-2` is always an integer literal, so when subtracting be sure to leave a space between the `-` and a following literal number.
