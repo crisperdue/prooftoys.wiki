@@ -30,7 +30,7 @@ Only variable names are allowed as the bound variable in a function literal, and
 Any identifier that is not a variable name is a constant name. Also, any sequence of graphic characters other than alphabetics, numerics, underscores, dollar signs, parentheses, braces, brackets,
 single- and double-quotation marks, backquotes, colons, semicolons, commas and dots is a constant name.
 
-All of `"R",  "pi", "sin", "log10", ">=", and "-->", and "X"` are constant names.
+All of `R`,  `pi`, `sin`, `log10`, `>=`, and `-->` are constant names, but `X` is a variable name.
 
 Only named constants can have definitions.
 
