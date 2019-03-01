@@ -61,10 +61,11 @@ Names of the boolean operators favor programming language practice over mathemat
 | `+, -` | +, - | add and subtract
 | `*, /` | ⋅, / | multiply and divide
 
-Negation and reciprocal are represented by `neg` and `recip`. The predicate `R` is true
-for just the real numbers.
+Negation and reciprocal are represented by `neg` and `recip`, which are unary operators,
+which have higher precedence than binary operators, but lower precedence than named functions.
 
-Named functions (beginning with a letter or underscore) have higher precedence than any of these, so for example
+Named functions (beginning with a letter or underscore) have higher
+precedence than any of these, so for example
 ```
 f x * g x
 ```
@@ -72,17 +73,6 @@ is the same as
 ```
 (f x) * (g x)
 ```
-
-Additional predefined names are:
-
-```
-forall (universal quantifier, displayed as ∀)
-exists (existential quantifier, displayed as ∃)
-not (boolean negation)
-```
-
-So we can write `(forall {x. x = x})` (displayed as 
-<font face="STIXGeneral,Times">∀{_x_. _x_ = _x_}</font>) meaning that all things are equal to themselves.
 
 Like most other higher-order logics, our system is built on lambda calculus, in other words anonymous functions with named variables.
 These are enclosed in braces a bit as in code blocks as seen in the
