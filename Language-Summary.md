@@ -20,10 +20,10 @@ A variable name is a single letter optionally followed by any number of undersco
 An underscore or letter optionally followed by any number of letters, digits, and underscores
 is an identifier.
 
-For example `"a", "b", "x", "P", "PI", "y0",  "sin", "_sin, and "_log10"` are identifiers.
+For example `a`, `b`, `x`, `P`, `PI`, `y0`,  `sin`, `_sin`, and `_log10` are identifiers.
 
-Sequences of characters that are not whitespace, not the quote character ("), and not letters,
-digits, or underscores, are operator names.
+Sequences of characters that are not whitespace, not reserved as shown above, and not letters,
+digits, or underscores are operator names.
 
 Only variable names are allowed as the bound variable in a function literal, and substitution can only be applied to variables, not constants.
 
@@ -52,8 +52,8 @@ Names of the boolean operators favor programming language practice over mathemat
 | `==` | ⇔ | Logical equivalence.  Note: currently same as = but lower precedence
 | `=>` | ⇒ | implication
 | `=, !=` | =, ≠ | equality and its negation
-| `|` | `|` | or
-| `&` | & | and
+| `\|` | `∨` | or
+| `&` | ∧ | and
 | `<, <=, >, >=` | <, ≤, >, ≥ | inequality operators
 | `+, -` | +, - | add and subtract
 | `*, /` | ⋅, / | multiply and divide
