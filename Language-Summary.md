@@ -82,8 +82,8 @@ So we can write `(forall {x. x = x})` (displayed as
 <font face="STIXGeneral,Times">∀{_x_. _x_ = _x_}</font>) meaning that all things are equal to themselves.
 
 Like most other higher-order logics, our system is built on lambda calculus, in other words anonymous functions with named variables.
-These are enclosed in braces a bit as in the 
+These are enclosed in braces a bit as in code blocks as seen in the
 [Ruby](http://en.wikipedia.org/wiki/Ruby_(programming_language)#Blocks_and_iterators)
-programming or Smalltalk function blocks,
+programming language or function blocks in the Smalltalk programming language,
 like this: *`{x. x}`* for an identity function, with a dot (".") following the name of the
 formal parameter.
