@@ -1,12 +1,12 @@
 ## Principles
 
-The Prooftoys implementation is built around the ideas of a small kernel and reliable extensibility.
+The Prooftoys implementation is built around the ideas of a small kernel and extensibility.
 The only primitive rule of inference is Rule R, which replaces any part of a proved formula (except
 a formal parameter name) using a proved equation that has the same expression as its left-hand side.
 
 The implementation of Rule R requires each of its input formulas to be justified either as an axiom or as a consequence of Rule R.  Thus in a fully safe language, only properly justified formulas would be identified as theorems.
 
-Even without using a safe language, the fact that every proved formula has a justification means that the correctness of all theorems is auditable by tracing back through all of the justifications and replaying the inferences.
+Even in JavaScript in a web browser, the fact that every proved formula has a justification means that the correctness of all theorems is auditable by tracing back through all of the justifications and replaying the inferences.
 
 ## Paths
 
@@ -17,9 +17,10 @@ Paths have segments, and in almost all cases can be passed to functions as strin
 
 ## Building a proof
 
-Invoking a rule of inference (or theorem) is done by calling {{{Y.rules.<ruleName>}}} and passing all needed inputs as arguments.  For example if "equation1" and "step2" have been proved, and the variable "path" is a Path to the desired subexpression of step2, use of Rule R could look like:
+Invoking a rule of inference (or theorem) is done by calling `Toy.rules.<ruleName>` and passing all needed inputs as arguments.  In source files, normally a constant "rules" is defined with the value of `Toy.rules`. 
+So for example if "equation1" and "step2" have been proved, and the variable "path" is a Path to the desired subexpression of step2, use of Rule R could look like:
 ```
-var step3 = Y.rules.r(equation1, step2, path);
+var step3 = rules.r(equation1, step2, path);
 ```
 
 The value of this function call is the result of applying Rule R to the arguments, and includes a justification.
