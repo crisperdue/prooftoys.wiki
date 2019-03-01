@@ -52,7 +52,7 @@ Names of the boolean operators favor programming language practice over mathemat
 | `==` | ⇔ | Logical equivalence.  Note: currently same as = but lower precedence
 | `=>` | ⇒ | implication
 | `=, !=` | =, ≠ | equality and its negation
-| `\|` | `∨` | or
+| `\|` | ∨ | or
 | `&` | ∧ | and
 | `<, <=, >, >=` | <, ≤, >, ≥ | inequality operators
 | `+, -` | +, - | add and subtract
