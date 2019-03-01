@@ -8,29 +8,29 @@ Except when using notation for hypotheses, the language is entirely based on exp
 
 ## Special characters
 
-The characters ", ', (, ), [, ], {, }, \, #, backquote (`), colon (:), and dot (.) are special 
+The characters `"`, `'`, `(`, `)`, `[`, `]`, `{`, `}`,
+`\`, `#`, `` ` ``, `:`, and `.` are special 
 and never part of any variable, constant, or operator name.
 
 ## Variables and constants
 
-A single lower-case letter optionally followed by any number of underscores or digits is a variable. Alternatively any identifier beginning with an underscore ("{{{_}}}") is also a variable. Only variables can be names of formal parameters of functions.  This includes the ability to be quantified as with 
-"forall" (∀) or "exists" (∃).
+A variable name is a single letter optionally followed by any number of underscores or digits. Alternatively any identifier beginning with an underscore ("`_`") is also a variable name.  The identifiers `T`, `F`, `R`, and `e` however are reserved for names of commonly-used constants.
+
 
 An underscore or letter optionally followed by any number of letters, digits, and underscores
-is a regular name.
+is an identifier.
 
-For example `"a", "b", "x", "P", "PI", "y0",  "sin", "_sin, and "_log10"` are names.
+For example `"a", "b", "x", "P", "PI", "y0",  "sin", "_sin, and "_log10"` are identifiers.
 
 Sequences of characters that are not whitespace, not the quote character ("), and not letters,
 digits, or underscores, are operator names.
 
-Only regular names can appear bound (by a quantifier or as the bound variable in a functional
-expression.
+Only variable names are allowed as the bound variable in a function literal, and substitution can only be applied to variables, not constants.
 
-Any identifier that is not a variable name is a symbolic constant. Also, any sequence of graphic characters other than alphabetics, numerics, underscores, dollar signs, parentheses, braces, brackets,
+Any identifier that is not a variable name is a constant name. Also, any sequence of graphic characters other than alphabetics, numerics, underscores, dollar signs, parentheses, braces, brackets,
 single- and double-quotation marks, backquotes, colons, semicolons, commas and dots is a constant name.
 
-For example, `"R",  "pi", "sin", "log10", ">=", and "-->", and "X"` are constant names.
+All of `"R",  "pi", "sin", "log10", ">=", and "-->", and "X"` are constant names.
 
 Only named constants can have definitions.
 
