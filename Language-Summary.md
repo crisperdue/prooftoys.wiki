@@ -50,7 +50,7 @@ Names of the boolean operators favor programming language practice over mathemat
 | *Symbol* | *Display* | *Typical usage* 
 |----------|-----------|----------------
 | `==` | ⇔ | Logical equivalence.  Note: currently same as = but lower precedence
-| `==>` | ⇒ | implication
+| `=>` | ⇒ | implication
 | `=, !=` | =, ≠ | equality and its negation
 | `|` | `|` | or
 | `&` | & | and
