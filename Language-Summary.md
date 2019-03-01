@@ -64,15 +64,28 @@ Names of the boolean operators favor programming language practice over mathemat
 Negation and reciprocal are represented by `neg` and `recip`, which are unary operators,
 which have higher precedence than binary operators, but lower precedence than named functions.
 
-Named functions (beginning with a letter or underscore) have higher
+Functions with names that are identifiers, both constants and variables, have higher
 precedence than any of these, so for example
 ```
-f x * g x
+f x * g y
 ```
 is the same as 
 ```
-(f x) * (g x)
+(f x) * (g y)
 ```
+and both of these have calls a function `f` and a function `g`, each taking one argument.
+
+To call a function `f` with multiple arguments, simply write an additional expression for each
+argument, like this:
+
+    f (x + y) z (g w)
+
+This represents a call to `f` with arguments `x + y`, `z`, and `g w`
+Predicates use the same notation.
+
+Writing `f(x)` means the same as `f x`, but `f (x y)` is a call to a function `f` of one
+argument, the result of applying function `x` to `y`, *not* a call to a function `f`
+of two arguments.
 
 Like most other higher-order logics, our system is built on lambda calculus, in other words anonymous functions with named variables.
 These are enclosed in braces a bit as in code blocks as seen in the
