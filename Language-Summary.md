@@ -85,21 +85,3 @@ Like most other higher-order logics, our system is built on lambda calculus, in 
 These are enclosed in braces a bit as in 
 [http://en.wikipedia.org/wiki/Ruby_(programming_language)#Blocks_and_iterators Ruby], or even Smalltalk function blocks,
 like this: *`{x. x}`* for an identity function, with a dot (".") following the name of the one formal parameter.
-
-## Notation for hypotheses
-
-In our system, a line with hypotheses have the same meaning as a line without hypotheses.  The numbers to the left of the turnstile symbol (⊦) indicate the line number where a subexpression was introduced using the _assume_ pseudo-inference rule.  The referenced expressions are effectively joined with `&`, so in a proof fragment like this:
-
-```
-1. 1 ⊦ p T
-2. 2 ⊦ p F
-3. 1, 2 ⊦ ∀{x. p x}
-```
-
-line 3 has the same meaning as
-
-```
-p T & p F ⇒ ∀{x. p x}
-```
-
-The notation used (with hypotheses or without them) does affect the operation of some rules of inference such as _modus ponens_.  In general the rules of inference do not modify the hypotheses, but only carry them down from one step to the next, while transforming the main part of the proof line.
