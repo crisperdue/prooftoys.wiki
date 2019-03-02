@@ -1,10 +1,10 @@
-## Reading a Mathtoys proof
+# Reading a Mathtoys proof
 
 This assumes you are familiar with the concepts of classical logic, such as boolean values,
 boolean operators, functions, predicates, relations, quantifiers, and their meanings,
 and have at least some acquaintance with typical logic notation.
 
-### Mathtoys syntax
+## Expression syntax
 
 Mathtoys notation is conventional in many ways, with several infix operators, each
 having a certain precedence, unary operators, and calls to functions and predicates.
@@ -23,11 +23,17 @@ Mathtoys does not currently provide a way to declare the type of a variable,
 but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
 predefined.
 
+## Functional expressions
+
 Mathtoys has lambda expressions, but uses a notation with brackets and braces rather
 than the greek lambda character.  For example a definition of a function that squares
 a number looks like:
 
     square = [x. x * x]
+
+
+**Note:** Brackets and braces are parsed exactly the same, and all Mathtoys
+displays of functions like this use braces, e.g. `{x. x * x}`.
 
 In lambda notation this would be `square = λx. x * x`.
 
