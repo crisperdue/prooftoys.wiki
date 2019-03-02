@@ -1,11 +1,39 @@
 ## Reading a Mathtoys proof
 
 This assumes you are familiar with the concepts of classical logic, such as boolean values,
-boolean operators, functions, predicates, relations, quantifiers, and their meanings.
+boolean operators, functions, predicates, relations, quantifiers, and their meanings,
+and have at least some acquaintance with typical logic notation.
 
 ### Mathtoys syntax
 
 Mathtoys notation is conventional in many ways, with several infix operators, each
 having a certain precedence, unary operators, and calls to functions and predicates.
 For more details on all of this, see the [language summary](Language-Summary).
+
+Be aware that, except for functions declared with infix syntax, a function call
+to `f` with argument `g x` is written as `f (g x)`.  The expression `f g x` represents
+a call to `f` with two argument, `g` and `x`.
+
+The logic is higher-order, so a variable can range over ordinary objects such as
+numbers, or it can range over predicates or functions.  Predicates
+are treated as functions in Mathtoys, a predicate being a function whose value
+is boolean, either true (`T`) or false (`F`).
+
+Mathtoys does not currently provide a way to declare the type of a variable,
+but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
+predefined.
+
+Mathtoys has lambda expressions, but uses a notation with brackets and braces rather
+than the greek lambda character.  For example a definition of a function that squares
+a number looks like:
+
+    square = [x. x * x]
+
+In lambda notation this would be `square = λx. x * x`.
+
+Similarly, a predicate that is true just for positive numbers could be defined as:
+
+    positive = {x. 0 < x}
+
+
 
