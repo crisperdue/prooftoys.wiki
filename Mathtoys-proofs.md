@@ -44,7 +44,9 @@ Or if
 
 we can proceed as follows:
 
-| A ⇒ (B ≡ T) | (_tautology_)
-| A ⇒ (T ⇒ C) | (_replace B with T assuming A_)<br>
-| A ⇒ C       | (_simplify using tautology_)
+| Step | Explanation
+| --- | ---
+| A ⇒ (B ≡ T) | _tautology_
+| A ⇒ (T ⇒ C) | _replace B with T assuming A_
+| A ⇒ C       | _simplify using tautology_
 
