@@ -35,5 +35,19 @@ Similarly, a predicate that is true just for positive numbers could be defined a
 
     positive = {x. 0 < x}
 
+For predicates, the notation works very much like set notation.
+
+For a relation, the logic uses nested lambdas.
+So we can define "greater than" in terms of "less than" like this:
+
+    greater = {x. {y. y < x}}
+
+With this definition it is true that `greater x y == y < x`.
+
+Compare this with set notation for a relation where we might have
+
+    greater = {<x, y> | y < x}
+
+or similar.
 
 
