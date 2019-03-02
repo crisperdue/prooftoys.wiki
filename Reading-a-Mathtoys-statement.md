@@ -1,6 +1,8 @@
-# Reading a Mathtoys proof
+# Reading a Mathtoys statement
 
-This assumes you are familiar with the concepts of classical logic, such as boolean values,
+Reading this should help you interpret logical statements in Mathtoys.
+
+It assumes you are familiar with the concepts of classical logic, such as boolean values,
 boolean operators, functions, predicates, relations, quantifiers, and their meanings,
 and have at least some acquaintance with typical logic notation.
 
