@@ -21,6 +21,13 @@ is unclear, consider reading some of the documentation on the
 logical language.
 
 Proof steps also often use the fact (a tautology) that any statement `A` in the logic
-is equivalent to `A == T` and to `T == A`, and a few other tautologies
-involving `T`, such as `A == A & T`, and `(T => A) == A`.
+is equivalent to `A == T`.  So if a proved statement `A` occurs within
+another proved statement, the occurrence can be replaced with T.  Or if `A => B`
+is proved and `B` occurs within another statement, then `B` can be replaced
+with `T`, adding `A` to the assumptions of the target statement.
+
+Going the other way, tautologies involving `T`, such as
+`A == A & T`, and `(T => A) == A`, can enable us to introduce
+occurrences of `T`, and those can be replaced with a proved statement
+or the conclusion part of a proved statement.
 
