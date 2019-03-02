@@ -26,8 +26,8 @@ another proved statement, the occurrence can be replaced with T.
 
 So if we have both:
 
-> (1) &#x22a2; A<br>
-> (2) &#x22a2; A ⇒ B
+> (1) A<br>
+> (2) A ⇒ B
 
 We can replace the `A` in (2) with T, giving:
 
@@ -39,16 +39,12 @@ equivalent to just:
 
 Or if
 
-> ⊢ A ⇒ B<br>
-> ⊢ B ⇒ C
+> A ⇒ B<br>
+> B ⇒ C
 
+we can proceed as follows:
 
-we can use the fact that 
-is proved and `B` occurs within another statement, then `B` can be replaced
-with `T`, adding `A` to the assumptions of the target statement.
-
-Going the other way, tautologies involving `T`, such as `A ≡ A ∧ T`,
-and `(T => A) == A`, can enable us to introduce
-occurrences of `T`, and those can be replaced with a proved statement
-or the conclusion part of a proved statement.
+> A ⇒ (B ≡ T)  (_tautology_)<br>
+> A ⇒ (T ⇒ C)  (_replace B with T assuming A_)<br>
+> A ⇒ C        (_simplify using tautology_)
 
