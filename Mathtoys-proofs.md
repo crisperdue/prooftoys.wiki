@@ -21,7 +21,7 @@ is unclear, consider reading some of the documentation on the
 logical language.
 
 Proof steps also often use the fact (a tautology) that any statement `A` in the logic
-is equivalent to <code>A &equiv; T</code>.  So if a proved statement `A` occurs within
+is equivalent to <code>A ≡ T</code>.  So if a proved statement `A` occurs within
 another proved statement, the occurrence can be replaced with T.  
 
 So if we have both:
