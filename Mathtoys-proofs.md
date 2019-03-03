@@ -14,7 +14,8 @@ only relies on the implementation of the base-level primitives.
 
 Most proof steps are of one of the following kinds, or combinations
 of a handful of these.  They are: proving a tautology; substitution;
-and rewriting (which is pattern matching followed by substitution).
+and rewriting (which is pattern matching that generates a substitution,
+followed by substitution, and then replacement).
 
 This uses some of the logical notation of Mathtoys.  If the notation
 is unclear, consider reading some of the documentation on the
@@ -46,9 +47,9 @@ we can proceed as follows:
 
 | Step | Replace | Using
 | ---- | ------- | -----
-| (3) A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T))
+| (3) A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T)) (_tautology_)
 | (4) A ⇒ (T ⇒ C) | _B in step 2_ | _step 3_
-| (5) A ⇒ C | T ⇒ C | (T ⇒ C) ≡ C _in step 4_
+| (5) A ⇒ C | T ⇒ C | (T ⇒ C) ≡ C _in step 4_ (_tautology_)
 
 In step 3, `B` is equivalent to `T` conditionally ("if `A`"), so step 4 is
 conditional on `A`.
