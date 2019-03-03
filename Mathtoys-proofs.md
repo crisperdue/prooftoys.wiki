@@ -46,7 +46,9 @@ we can proceed as follows:
 
 | Step | Replace | Using
 | ---- | ------- | -----
-| A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T))
-| (A ∧ T) ⇒ C) | _B in (2)_ | _replace with assumptions_
-| A ⇒ C | A ∧ T | (A ∧ T) ≡ A
+| (3) A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T))
+| (4) A ⇒ (T ⇒ C) | _B in step 2_ | _step 3_
+| (5) A ⇒ C | A ∧ T | (A ∧ T) ≡ A
 
+In step 3, `B` is equivalent to `T` conditionally ("if `A`"), so step 4 is
+conditional on `A`.
