@@ -48,7 +48,7 @@ we can proceed as follows:
 | ---- | ------- | -----
 | (3) A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T))
 | (4) A ⇒ (T ⇒ C) | _B in step 2_ | _step 3_
-| (5) A ⇒ C | A ∧ T | (A ∧ T) ≡ A
+| (5) A ⇒ C | T ⇒ C | (T ⇒ C) ≡ C _in step 4_
 
 In step 3, `B` is equivalent to `T` conditionally ("if `A`"), so step 4 is
 conditional on `A`.
