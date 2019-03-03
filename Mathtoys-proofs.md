@@ -39,14 +39,14 @@ equivalent to just:
 
 Or if
 
-> A ⇒ B<br>
-> B ⇒ C
+> (1) A ⇒ B<br>
+> (2) B ⇒ C
 
 we can proceed as follows:
 
-| Step | Explanation
-| --- | ---
-| A ⇒ (B ≡ T) | _tautology_
-| A ⇒ (T ⇒ C) | _replace B with T assuming A_
-| A ⇒ C       | _simplify using tautology_
+| Step | Replace | Using
+| ---- | ------- | -----
+| A ⇒ (B ≡ T) | _all of step 1_ | (A ⇒ B) ≡ (A ⇒ (B ≡ T))
+| (A ∧ T) ⇒ C) | _B in (2)_ | _replace with assumptions_
+| A ⇒ C | A ∧ T | (A ∧ T) ≡ A
 
