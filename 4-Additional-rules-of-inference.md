@@ -5,13 +5,17 @@ They are all implemented through multiple applications of Rule R and/or
 Rule R'.  Capital letters A, B, and C are schemas to be substituted syntactically
 with wffs.
 
-> forall {x. A}
-> A
+**Universal quantifier elimination**
+> _From:_ forall {x. A}<br>
+> _To:_ A
 
-> X = Y
-> {x. X} = {x. Y}
+**Binding an equation**
+> _From:_ X = Y<br>
+> _To:_ {x. X} = {x. Y}
 
-> P = {x. A}
-> P x = A
+**Unbinding an equation**
+> _From:_ P = {x. A}<br>
+> _To:_ P x = A
+
 
 
