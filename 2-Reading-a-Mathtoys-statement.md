@@ -58,4 +58,19 @@ Compare this with set notation for a relation where we might have
 
 or similar.
 
+## Quantifiers
+
+Quantifiers are not primitive in this logic, and instead have definitions.
+A typical statement with a universal quantifier has a form like:
+
+> ∀ {x. p x}
+
+and a typical existential statement looks something like:
+
+> ∃ {x. p x}
+
+An expression of the form `{x. p x}` can be shortened to just `p`,
+and indeed in some situations you will see a statement such as:
+
+> ∃ p
 
