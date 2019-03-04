@@ -102,5 +102,5 @@ We can proceed as follows:
 | (4) A ⇒ (T ⇒ C) | _B in step 2_ | _step 3_
 | (5) A ⇒ C | T ⇒ C in step 4 | (T ⇒ C) ≡ C (_tautology_)
 
-In step 3, `B` is equivalent to `T` conditionally ("if `A`"), so step 4 is
+In step 3, `B` is equivalent to `T` conditionally ("_if A_"), so step 4 is
 conditional on `A`.
