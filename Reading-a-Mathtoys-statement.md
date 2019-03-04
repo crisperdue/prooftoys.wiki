@@ -34,8 +34,8 @@ a number looks like:
     square = [x. x * x]
 
 
-**Note:** Brackets and braces are parsed exactly the same, and all Mathtoys
-displays of functions like this use braces, e.g. `{x. x * x}`.
+**Note:** Brackets and braces are parsed exactly the same, but Mathtoys
+_displays all functions and predicates_  using **braces**, e.g. `{x. x * x}`.
 
 In lambda notation this would be `square = λx. x * x`.
 
