@@ -1,13 +1,15 @@
 # About Mathtoys proofs
 
-The logic underlying proofs in Mathtoys has a very small number
+The logic underlying proofs in Mathtoys is Professor
+Peter B. Andrews' Q<sub>0</sub>.  It has a very small number
 of primitive concepts, with one simple rule of inference,
 substitution embodied in an axiom schema, and three more
-axioms.
+axioms.  This is a very simple system, but the deductive steps
+are small and not convenient for the user.
 
 Proofs that you will work with in Mathtoys also use a small number
 of different concepts and operations, but usually you will work
-with operations that are at a somewhat higher level.  The higher-level
+with operations that are at a higher level.  The higher-level
 deduction steps you use in a proof actually do their work using
 the low-level primitives, so the correctness of proofs in Mathtoys
 only relies on the implementation of the base-level primitives.
@@ -16,6 +18,39 @@ Most proof steps are of one of the following kinds, or combinations
 of a handful of these.  They are: proving a tautology; substitution;
 and rewriting (which is pattern matching that generates a substitution,
 followed by substitution, and then replacement).
+
+## Replacement
+
+Mathtoys uses two forms of replacement: the primitive replacement rule
+of Q<sub>0</sub> (Rule R), and replacement under assumption(s), a derived rule
+of inference also described in the exposition of the Q<sub>0</sub> logic
+in Professor Andrews' text (Rule R').
+
+Rule R allows an arbitrary term appearing anywhere in a proof step to
+be replaced by another term proven to be always equal to it.  Equality
+applies to individuals, functions, predicates, et cetera, and also to
+boolean values.  So logical equivalence counts as equality.
+
+Schematically, we can write the equality needed for use of Rule R as
+
+    A = B   (or A &equiv; B)
+
+An occurrence of A in a proof step can be replaced by B anywhere.
+
+With Rule R', the equality applies under assumptions, and the needed
+fact or proof step has the schematic form:
+
+    A => (B = C) (or as before, A => (B == C)
+
+Application of Rule R' to a sentence S results in a sentence of the form:
+
+    A => S'
+
+where S' is like S, but with an occurrence of A replaced by B.  (Use of
+Rule R' is also restricted to ensure that occurrences of the same variable
+in the input equation continue to refer to the same variable in the result.)
+
+## A sample proof
 
 This uses some of the logical notation of Mathtoys.  If the notation
 is unclear, consider reading some of the documentation on the
