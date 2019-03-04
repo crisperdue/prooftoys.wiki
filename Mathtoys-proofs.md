@@ -19,6 +19,10 @@ of a handful of these.  They are: proving a tautology; substitution;
 and rewriting (which is pattern matching that generates a substitution,
 followed by substitution, and then replacement).
 
+When you understand that Mathtoys uses pattern matching to find and
+apply substitutions, and follows them with replacement using equations,
+you will understand perhaps 80% of Mathtoys inference steps.
+
 ## Inference by "replacement"
 
 Mathtoys uses two forms of replacement: the primitive replacement rule
