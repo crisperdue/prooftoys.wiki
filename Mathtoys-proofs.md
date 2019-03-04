@@ -7,7 +7,7 @@ substitution embodied in an axiom schema, and three more
 axioms.  This is a very simple system, but the deductive steps
 are small and not convenient for the user.
 
-Proofs that you will work with in Mathtoys also use a small number
+Proofs that you will actually work with in Mathtoys also use a small number
 of different concepts and operations, but usually you will work
 with operations that are at a higher level.  The higher-level
 deduction steps you use in a proof actually do their work using
