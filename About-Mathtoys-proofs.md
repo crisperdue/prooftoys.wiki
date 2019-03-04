@@ -54,15 +54,21 @@ where S' is like S, but with an occurrence of A replaced by B.  (Use of
 Rule R' is also restricted to ensure that occurrences of the same variable
 in the input equation continue to refer to the same variable in the result.)
 
-## A sample proof
+## Sample proofs
 
-This uses some of the logical notation of Mathtoys.  If the notation
+In this section are demonstrations of reasoning in the traditional form of
+Modus Ponens, and Modus Ponens under assumptions.  This should help you see
+how inference by replacement enables other traditional rules of inference
+
+Here we use some of the logical notation of Mathtoys.  If the notation
 is unclear, consider reading some of the documentation on the
 logical language.
 
 Proof steps also often use the fact (a tautology) that any statement `A` in the logic
 is equivalent to <code>A ≡ T</code>.  So if a proved statement `A` occurs within
-another proved statement, the occurrence can be replaced with T.  
+another proved statement, the occurrence can be replaced with T.
+
+### Modus Ponens
 
 So if we have both:
 
@@ -77,12 +83,18 @@ equivalent to just:
 
 > ⊢ B
 
-Or if
+### Modus Ponens under assumptions
+
+Here we are given:
 
 > (1) A ⇒ B<br>
 > (2) B ⇒ C
 
-we can proceed as follows:
+and will prove that
+
+> A ⇒ C
+
+We can proceed as follows:
 
 | Step | Replace | Using
 | ---- | ------- | -----
