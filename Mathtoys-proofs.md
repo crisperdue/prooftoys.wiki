@@ -19,7 +19,7 @@ of a handful of these.  They are: proving a tautology; substitution;
 and rewriting (which is pattern matching that generates a substitution,
 followed by substitution, and then replacement).
 
-## Replacement
+## Inference by "replacement"
 
 Mathtoys uses two forms of replacement: the primitive replacement rule
 of Q<sub>0</sub> (Rule R), and replacement under assumption(s), a derived rule
@@ -29,7 +29,7 @@ in Professor Andrews' text (Rule R').
 Rule R allows an arbitrary term appearing anywhere in a proof step to
 be replaced by another term proven to be always equal to it.  Equality
 applies to individuals, functions, predicates, et cetera, and also to
-boolean values.  So logical equivalence counts as equality.
+boolean values.  So logical equivalence is a form of equality.
 
 Schematically, we can write the equality needed for use of Rule R as
 
