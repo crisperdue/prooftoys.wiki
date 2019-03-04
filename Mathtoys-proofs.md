@@ -15,8 +15,8 @@ the low-level primitives, so the correctness of proofs in Mathtoys
 only relies on the implementation of the base-level primitives.
 
 Most proof steps are of one of the following kinds, or combinations
-of a handful of these.  They are: proving a tautology; substitution;
-and rewriting (which is pattern matching that generates a substitution,
+of a handful of these.  They are: _proving a tautology_; _substitution_;
+and _rewriting_ (which is pattern matching that generates a substitution,
 followed by substitution, and then replacement).
 
 When you understand that Mathtoys uses pattern matching to find and
