@@ -33,18 +33,18 @@ boolean values.  So logical equivalence counts as equality.
 
 Schematically, we can write the equality needed for use of Rule R as
 
-    A = B   (or A &equiv; B)
+> A = B   (or A ≡ B)
 
 An occurrence of A in a proof step can be replaced by B anywhere.
 
 With Rule R', the equality applies under assumptions, and the needed
 fact or proof step has the schematic form:
 
-    A => (B = C) (or as before, A => (B == C)
+> A ⇒ (B = C) (or as before, A ⇒ (B ≡ C)
 
 Application of Rule R' to a sentence S results in a sentence of the form:
 
-    A => S'
+> A ⇒ S'
 
 where S' is like S, but with an occurrence of A replaced by B.  (Use of
 Rule R' is also restricted to ensure that occurrences of the same variable
