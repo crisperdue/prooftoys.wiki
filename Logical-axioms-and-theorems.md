@@ -22,3 +22,36 @@ variables distinct.
 
 ## Theorems of the logic
 
+```
+forall {x. T}
+exists {x. T}
+not (forall {x. F})
+forall p => p x
+forall {x. p x => q x} => (forall p => forall q)
+forall {x. p x => q x} => (exists p => exists q)
+forall {x. forall {y. p x y}} == forall {y. forall {x. p x y}}
+exists {x. exists {y. p x y}} == exists {y. exists {x. p x y}}
+forall {x. p | q x} == (p | forall q)
+exists {x. p & q x} == p & exists q
+forall {x. p => q x} == (p => forall q)
+forall {x. p} == p
+exists {x. p} == p
+forall {x. p x & q x} == forall p & forall q
+exists {x. p x | q x} == exists p | exists q
+forall p | forall q => forall {x. p x | q x}
+exists {x. p x & q x} => exists p & exists q
+forall {x. p x => q} == (exists p => q)
+(x = y) == (y = x)
+x = y & y = z => x = z
+{x. p x} = p
+exists1 p == exists {x. p = {y. y = x}}
+exists1 p == exists {x. forall {y. p y == y = x}}
+exists1 p == exists {y. p y & forall {z. p z => z = y}}
+exists1 p => (p x == x = the1 p)
+exists1 p => (p x == x = the p)
+f x = the1 (Q x) & exists1 (Q x) => (Q x y == f x = y)
+p x & forall {y. p y => y = x} => exists1 p
+c => if c x y = x
+not c => if c x y = y
+exists1 p => the1 p = the p
+```
