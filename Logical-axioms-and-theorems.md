@@ -20,6 +20,10 @@ not free in `{x. R}`).  Furthermore, if R binds `x`, proper substitution
 renames the occurrences of `x` bound in `R` as needed to keep distinct
 variables distinct.
 
+Also expect an axiom of infinity, such as one that states that the collection
+of all individuals can be placed in 1 to 1 correspondence with a subset
+of itself.
+
 ## Theorems of the logic
 
 ```
