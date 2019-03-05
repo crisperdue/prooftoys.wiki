@@ -27,7 +27,7 @@ of itself.
 ## Definitions
 
 ```
-forall = (=) {x. T}
+forall = {p. p = {x. T}}
 (!=) = {x. {y. not (x = y)}}
 exists = {p. p != {x. F}}
 exists1 = {p. exists {x. p = {y. y = x}}}
