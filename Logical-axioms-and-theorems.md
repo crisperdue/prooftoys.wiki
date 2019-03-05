@@ -41,6 +41,8 @@ multi = {p. exists {x. exists {y. p x & p y & x != y}}}
 
 ## Theorems of the logic
 
+```p x => exists p ???```
+
 ```
 (x = y) == (y = x)
 x = y & y = z => x = z
