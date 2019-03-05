@@ -24,6 +24,21 @@ Also expect an axiom of infinity, such as one that states that the collection
 of all individuals can be placed in 1 to 1 correspondence with a subset
 of itself.
 
+## Definitions
+
+```
+forall = (=) {x. T}
+(!=) = {x. {y. not (x = y)}}
+exists = {p. p != {x. F}}
+exists1 = {p. exists {x. p = {y. y = x}}}
+if = {p. {x. {y. the1 {z. p & z = x | not p & z = y}}}}
+empty = {x. F}
+none = the1 empty
+(?) = {p. {x. if p x none}}
+ident = {x. x}
+multi = {p. exists {x. exists {y. p x & p y & x != y}}}
+```
+
 ## Theorems of the logic
 
 ```
