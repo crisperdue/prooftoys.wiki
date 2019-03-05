@@ -66,6 +66,9 @@ exists {x. p x | q x} == exists p | exists q
 forall p | forall q => forall {x. p x | q x}
 exists {x. p x & q x} => exists p & exists q
 forall {x. p x => q} == (exists p => q)
+exists p == not (forall {x. not (p x)})
+not (exists p) == forall {x. not (p x)}
+exists {x. not (p x)} == not (forall p)
 
 exists1 p == exists {x. p = {y. y = x}}
 exists1 p == exists {x. forall {y. p y == y = x}}
