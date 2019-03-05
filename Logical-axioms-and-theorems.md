@@ -41,7 +41,6 @@ multi = {p. exists {x. exists {y. p x & p y & x != y}}}
 
 ## Theorems of the logic
 
-```p x => exists p ???```
 
 ```
 (x = y) == (y = x)
@@ -52,6 +51,7 @@ forall {x. T}
 exists {x. T}
 not (forall {x. F})
 forall p => p x
+p x => exists p
 forall {x. p x => q x} => (forall p => forall q)
 forall {x. p x => q x} => (exists p => exists q)
 forall {x. forall {y. p x y}} == forall {y. forall {x. p x y}}
