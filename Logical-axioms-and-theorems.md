@@ -4,6 +4,10 @@ Tautologies are not listed here.
 
 ## Axioms
 
+Axiom 2 and axiom 3 are also shown in forms typically written when
+their functional parameters (f, g, h) are predicates, in other words
+they have boolean values.
+
 ```
 1) p T & p F == forall {a. p a}
 2) x = y => h x = h y
@@ -26,6 +30,20 @@ of itself.
 
 ## Definitions
 
+Definitions including all of those used in the theorems list below.
+Some additional definitions are used internally or in theorems
+about real numbers.
+
+All of these definitions have the form `<name> = <expression>` and meet the
+additional requirements for being safe definitions that cannot introduce
+contradictions into the logic.
+
+Definitions of the form `<name> = {x. <etc>}` or `<name> = {x. {y. <etc>}}`
+immediately imply statements of the form `<name> x = <etc>` or 
+`<name> x y = <etc>`.  For example we can immediately deduce from the
+definition of `!=` that `x != y == not (x = y)`, as the definition would
+be in first-order logic.
+
 ```
 forall = {p. p = {x. T}}
 (!=) = {x. {y. not (x = y)}}
@@ -34,7 +52,6 @@ exists1 = {p. exists {x. p = {y. y = x}}}
 if = {p. {x. {y. the1 {z. p & z = x | not p & z = y}}}}
 empty = {x. F}
 none = the1 empty
-(?) = {p. {x. if p x none}}
 ident = {x. x}
 multi = {p. exists {x. exists {y. p x & p y & x != y}}}
 ```
