@@ -74,6 +74,6 @@ exists1 p == exists {x. p = {y. y = x}}
 exists1 p == exists {x. forall {y. p y == y = x}}
 exists1 p == exists {y. p y & forall {z. p z => z = y}}
 exists1 p => (p x == x = the1 p)
-f x = the1 (Q x) & exists1 (Q x) => (Q x y == f x = y)
 p x & forall {y. p y => y = x} => exists1 p
+f x = the1 (Q x) & exists1 (Q x) => (Q x y == f x = y)
 ```
