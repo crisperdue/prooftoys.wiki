@@ -4,6 +4,11 @@ Tautologies are not listed here.
 
 ## Axioms
 
+In statements of theorems, we conventionally use letters f, g, and h
+to represent functions that return values that are not boolean.
+Letters p and q are used for predicates, in other words functions
+with boolean values.
+
 Axiom 2 and axiom 3 are also shown in forms typically written when
 their functional parameters (f, g, h) are predicates, in other words
 they have boolean values.
@@ -23,6 +28,9 @@ only replaces occurrences of `x` that are free in `R` (though of course
 not free in `{x. R}`).  Furthermore, if R binds `x`, proper substitution
 renames the occurrences of `x` bound in `R` as needed to keep distinct
 variables distinct.
+
+This process of converting `{x. R} S` to an equivalent term via proper
+substitution is known as "beta conversion".
 
 Also expect an axiom of infinity, such as one that states that the collection
 of all individuals can be placed in 1 to 1 correspondence with a subset
@@ -58,12 +66,35 @@ multi = {p. exists {x. exists {y. p x & p y & x != y}}}
 
 ## Theorems of the logic
 
-
+### Equality
 ```
 (x = y) == (y = x)
 x = y & y = z => x = z
 {x. p x} = p
+```
+When the last of this group is used to rewrite a term, it is
+often referred to as "eta conversion".
 
+### Quantifier laws
+
+The equivalences in this list can serve to simplify expressions with
+quantifiers or to move quantifiers in or out.
+
+In first-order logic forms such as `forall p` do not occur.  These can
+equally be read as for example `forall {x. p x}` using eta conversion.
+
+In a form such as `forall {x. p x}`, `p x` can be replaced by any boolean
+term using substitution for p, where p has the syntactic form
+`{z. <etc>}`.  Beta conversion (see above) replaces (substitutes) the
+name `x` for `z` throughout the body of the term used for `p`.
+
+Given a form such as `forall {x. p}`, it is not possible to substitute
+for `p` in a way that has the variable `x` in the result.  The reason is
+that proper substitution automatically renames the `x` in `forall {x. p}`
+to something else if `x` is free in the term that replaces `p`.  This
+corresponds to "not free" restrictions on certain terms with
+quantifiers in first-order logics.
+```
 forall {x. T}
 exists {x. T}
 not (forall {x. F})
@@ -86,7 +117,10 @@ forall {x. p x => q} == (exists p => q)
 exists p == not (forall {x. not (p x)})
 not (exists p) == forall {x. not (p x)}
 exists {x. not (p x)} == not (forall p)
+```
 
+### Unique existence
+```
 exists1 p == exists {x. p = {y. y = x}}
 exists1 p == exists {x. forall {y. p y == y = x}}
 exists1 p == exists {y. p y & forall {z. p z => z = y}}
