@@ -67,7 +67,7 @@ multi = {p. exists {x. exists {y. p x & p y & x != y}}}
 ## Theorems of the logic
 
 For a "live" display of all of these theorems, see
-<http://prooftoys.org/logic-theorems.html>.  It shows each theorem rendered
+<http://prooftoys.org/logic-facts.html>.  It shows each theorem rendered
 by the system, and gives access to their proofs.
 
 ### Equality
