@@ -104,3 +104,29 @@ We can proceed as follows:
 
 In step 3, `B` is equivalent to `T` conditionally ("_if A_"), so step 4 is
 conditional on `A`.
+
+## More rules of inference
+
+Here are some useful derived rules of inference.
+They are all implemented through multiple applications of Rule R and/or
+Rule R'.  Capital letters A, B, and C are schemas to be substituted syntactically
+with wffs.
+
+**Universal quantifier elimination**
+> _From:_ forall {x. A}<br>
+> _To:_ A
+
+**Binding an equation**
+> _From:_ X = Y<br>
+> _To:_ {x. X} = {x. Y}
+
+**Unbinding an equation**
+> _From:_ P = {x. A}<br>
+> _To:_ P x = A
+
+**Universal quantifier introduction**
+> _From:_ p x\
+> _To:_ forall {x. p x}
+
+For these and more examples "live", see
+<http://prooftoys.org/introduction.html>.
