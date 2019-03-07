@@ -42,6 +42,7 @@ Mathtoys has variables of all types, including functions and
 relations.  You do not write down the types, but Mathtoys assigns
 types when it parses and analyzes expressions.
 
+<div style="display: none>
 #### Reasoning
 
 Substitution
@@ -71,4 +72,6 @@ Reduction (advanced)
 ### Special cases
 
 R5239 and R5239a
+
+</div>
 
