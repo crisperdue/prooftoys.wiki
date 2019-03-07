@@ -1,4 +1,4 @@
-# Reading a Mathtoys statement
+# Reading Mathtoys statements
 
 Reading this should help you interpret logical statements in Mathtoys.
 
