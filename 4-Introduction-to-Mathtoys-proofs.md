@@ -107,9 +107,11 @@ conditional on `A`.
 
 ## More rules of inference
 
-Here are some useful derived rules of inference.
-They are all implemented through multiple applications of Rule R and/or
-Rule R'.  Capital letters A, B, and C are schemas to be substituted syntactically
+Here are some useful derived rules of inference.  They are all implemented
+by repeated use of the fundamental rules of inference, so none of them
+is essential, though they are handy tools.
+
+Capital letters A, B, and C here are schemas to be substituted syntactically
 with wffs.
 
 **Beta reduction (substitution into a function body)**
