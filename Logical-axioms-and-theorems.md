@@ -91,7 +91,8 @@ exist in the list below, you can read them as for example
 
 In a form such as `forall {x. p x}`, `p x` can match any statement.
 For example it can match `x + 0 = x`, though it does not look like it.
-The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`.
+The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`,
+and here `{z. z + 0 = z}` can match `p` in the usual way, and  `x` matches itself.
 Beta conversion (see above) replaces (substitutes) the
 name `x` for `z` throughout the body of the term used for `p`.
 
