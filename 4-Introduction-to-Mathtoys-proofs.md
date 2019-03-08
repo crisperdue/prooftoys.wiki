@@ -112,6 +112,16 @@ They are all implemented through multiple applications of Rule R and/or
 Rule R'.  Capital letters A, B, and C are schemas to be substituted syntactically
 with wffs.
 
+**Beta reduction (substitution into a function body)**
+> _From:_ {x. \<body>} \<term>\
+> _To:_ the body, with \<term> substituted for `x` throughout
+This can be done anywhere in any formula (because axiom 4 is an equation).
+
+**Substitution for free variable(s)**
+> _From:_ any proof step with one or more free variables\
+> _To:_ a similar proof step with arbitrary terms substituted for
+>    each variable. (The type of the term must match the type of its variable.)
+
 **Universal quantifier elimination**
 > _From:_ forall {x. A}<br>
 > _To:_ A
