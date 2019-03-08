@@ -107,7 +107,7 @@ something like `p x` in the same spot, it can match a true/false expression
 that may contain `x`.
 
 This notation captures the same idea as informal notations such as
-`forall x. phi(x)` sometimes found in textbooks.
+`∀ x. phi(x)` sometimes found in textbooks.
 
 ```
 forall {x. T}
