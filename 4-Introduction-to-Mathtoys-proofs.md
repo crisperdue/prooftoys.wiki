@@ -105,25 +105,46 @@ We can proceed as follows:
 In step 3, `B` is equivalent to `T` conditionally ("_if A_"), so step 4 is
 conditional on `A`.
 
+## About the notation
+
+Before learning about more handy rules of inference, let's clarify
+a bit the notation being used here.
+
+Capital letters A, B, and C here are schemas to be replaced
+with terms with true/false values ("boolean" terms).  Letters
+f, g, and h are for functions.  Letters p and q are for predicates,
+which in the logic of Mathtoys / Prooftoys are simply functions
+that return true/false values.  The letters x, y, and z are for terms that
+represent simple values such as numbers that are not functions or predicates.
+
+Predicates can be viewed as collections of values, and
+our notation with braces ("`{x. \<whatever>}`") takes advantage of this.
+
+This logic also supports concepts such as collections of functions,
+functions that have functions as arguments and/or return values, and so on,
+but that is a more advanced topic.
+
 ## More rules of inference
 
 Here are some useful derived rules of inference.  They are all implemented
-by repeated use of the fundamental rules of inference, so none of them
-is essential, though they are handy tools.
+by repeated use of the fundamental rules of inference.
 
-Capital letters A, B, and C here are schemas to be substituted syntactically
-with wffs.
+**Substitution for free variable(s)**
+> _From:_ any proof step with one or more free variables\
+> _To:_ a similar proof step with arbitrary terms substituted for
+>    each variable. 
+
+**Universal instantiation**
+> _From:_ forall {x. \<body>}
+> _To:_ \<body> with a term of your choice substituted for `x`.
 
 **Beta reduction (substitution into a function body)**
 > _From:_ {x. \<body>} \<term>\
 > _To:_ the body, with \<term> substituted for `x` throughout
 
-This can be done anywhere in any formula (because axiom 4 is an equation).
+This can be done anywhere in any formula.
 
-**Substitution for free variable(s)**
-> _From:_ any proof step with one or more free variables\
-> _To:_ a similar proof step with arbitrary terms substituted for
->    each variable. (The type of the term must match the type of its variable.)
+**Note on substitution in Prooftoys.** 
 
 **Universal quantifier elimination**
 > _From:_ forall {x. A}<br>
