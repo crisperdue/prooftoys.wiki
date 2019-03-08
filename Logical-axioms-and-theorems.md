@@ -81,8 +81,10 @@ often referred to as "eta conversion".
 
 ### Quantifier laws
 
-These laws all contain quantifiers, `forall`, `exists`, and `exists1`
-for "unique existence".  They need more explaining, but many simple
+These laws all contain quantifiers, `forall`, `exists`, or `exists1`
+for "unique existence".  A few also use `the1`, which gives the unique
+value satisfying a condition, if there is indeed exactly one such value.
+These rules need more explaining than the ones shown above, but many simple
 theorems do not need them, so on a first reading it might make sense
 to postpone studying them.  On the other hand, they correspond closely
 to laws that exist in first-order logic, and that may help some readers.
