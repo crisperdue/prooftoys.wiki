@@ -117,6 +117,7 @@ with wffs.
 **Beta reduction (substitution into a function body)**
 > _From:_ {x. \<body>} \<term>\
 > _To:_ the body, with \<term> substituted for `x` throughout
+
 This can be done anywhere in any formula (because axiom 4 is an equation).
 
 **Substitution for free variable(s)**
@@ -135,6 +136,7 @@ This can be done anywhere in any formula (because axiom 4 is an equation).
 **Unbinding an equation**
 > _From:_ P = {x. A}<br>
 > _To:_ P x = A
+
 This is useful for converting a definition from the basic
 form to the usual form seen in first-order logics.
 
