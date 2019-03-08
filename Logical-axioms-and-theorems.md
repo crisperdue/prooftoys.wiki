@@ -82,30 +82,33 @@ often referred to as "eta conversion".
 ### Quantifier laws
 
 The equivalences in this list can serve to simplify expressions with
-quantifiers or to move quantifiers in or out.
+quantifiers or to move quantifiers in or out.  Some of these contain
+expressions that may need more explaining.
 
-In first-order logic you do not see statements such as `forall p`.  Where they
+For example, in some of these theorems are terms such as `forall p`, that you
+would not see in first-order logic.  Where they
 exist in the list below, you can read them as for example
 `forall {x. p x}` using eta conversion.
 
-
-In a form such as `forall {x. p x}`, `p x` can match any statement.
-For example it can match `x + 0 = x`, though it does not look like it.
-The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`,
-and here `{z. z + 0 = z}` can match `p` in the usual way, and  `x` matches itself.
-Beta conversion (see above) replaces (substitutes) the
-name `x` for `z` throughout the body of the term used for `p`.
-
-This is useful because, given a form such as `forall {x. A}`, it is not possible to substitute
-for `p` in a way that has the variable `x` in the result.
+Also, in some of the theorem statements there are occurrences
+of the variable `A` in the scope of a bound variable.
+In a form such as `forall {x. A}`, it is not possible to substitute
+for `A` in a way that has the variable `x` in the result.
 Proper substitution automatically renames the `x` in `forall {x. A}`
-to something else if `x` is free in the term that replaces `p`, and you
-don't get the desired result. 
+to something else if `x` is free in the term that replaces `A`, so you
+would not get the desired result. 
 
-So in the theorems below, occurrences of `A` in the scope of a bound variable
+
 such as `x` cannot contain any (free) occurrences of `x`, but if you see
 something like `p x` in the same spot, it can match a true/false expression
 that may contain `x`.
+
+On the other hand, in a form such as `forall {x. p x}`, `p x` can match any term
+with a true/false value.
+For example it can match `x + 0 = x`, though it does not look like it.
+The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`.
+So substituting `{z. z + 0 = z}` for `p` and then using beta conversion
+(also a form of substitution, see above) results in `x + 0 = x` as desired.
 
 This notation captures the same idea as informal notations such as
 `∀ x. phi(x)` sometimes found in textbooks.
