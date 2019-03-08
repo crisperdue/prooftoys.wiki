@@ -84,21 +84,30 @@ often referred to as "eta conversion".
 The equivalences in this list can serve to simplify expressions with
 quantifiers or to move quantifiers in or out.
 
-In first-order logic forms such as `forall p` do not occur.  Where they
+In first-order logic you do not see statements such as `forall p`.  Where they
 exist in the list below, you can read them as for example
 `forall {x. p x}` using eta conversion.
 
-In a form such as `forall {x. p x}`, `p x` can be replaced by any boolean
-term using substitution for p, where p has the syntactic form
-`{z. <etc>}`.  Beta conversion (see above) replaces (substitutes) the
+
+In a form such as `forall {x. p x}`, `p x` can match any statement.
+For example it can match `x + 0 = x`, though it does not look like it.
+The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`.
+Beta conversion (see above) replaces (substitutes) the
 name `x` for `z` throughout the body of the term used for `p`.
 
-This is necessary because, given a form such as `forall {x. p}`, it is not possible to substitute
-for `p` in a way that has the variable `x` in the result.  The reason is
-that proper substitution automatically renames the `x` in `forall {x. p}`
-to something else if `x` is free in the term that replaces `p`.  This
-expresses the same idea as "not free" restrictions on certain terms with
-quantifiers in first-order logics.
+This is useful because, given a form such as `forall {x. A}`, it is not possible to substitute
+for `p` in a way that has the variable `x` in the result.
+Proper substitution automatically renames the `x` in `forall {x. A}`
+to something else if `x` is free in the term that replaces `p`, and you
+don't get the desired result. 
+
+So in the theorems below, occurrences of `A` in the scope of a bound variable
+such as `x` cannot contain any (free) occurrences of `x`, but if you see
+something like `p x` in the same spot, it can match a true/false expression
+that may contain `x`.
+
+This notation captures the same idea as informal notations such as
+`forall x. phi(x)` sometimes found in textbooks.
 
 ```
 forall {x. T}
@@ -110,16 +119,16 @@ forall {x. p x => q x} => (forall p => forall q)
 forall {x. p x => q x} => (exists p => exists q)
 forall {x. forall {y. p x y}} == forall {y. forall {x. p x y}}
 exists {x. exists {y. p x y}} == exists {y. exists {x. p x y}}
-forall {x. p | q x} == (p | forall q)
-exists {x. p & q x} == p & exists q
-forall {x. p => q x} == (p => forall q)
+forall {x. A | q x} == (A | forall q)
+exists {x. A & q x} == A & exists q
+forall {x. A => q x} == (A => forall q)
 forall {x. p} == p
 exists {x. p} == p
 forall {x. p x & q x} == forall p & forall q
 exists {x. p x | q x} == exists p | exists q
 forall p | forall q => forall {x. p x | q x}
 exists {x. p x & q x} => exists p & exists q
-forall {x. p x => q} == (exists p => q)
+forall {x. p x => A} == (exists p => A)
 exists p == not (forall {x. not (p x)})
 not (exists p) == forall {x. not (p x)}
 exists {x. not (p x)} == not (forall p)
