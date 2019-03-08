@@ -84,20 +84,22 @@ often referred to as "eta conversion".
 The equivalences in this list can serve to simplify expressions with
 quantifiers or to move quantifiers in or out.
 
-In first-order logic forms such as `forall p` do not occur.  These can
-equally be read as for example `forall {x. p x}` using eta conversion.
+In first-order logic forms such as `forall p` do not occur.  Where they
+exist in the list below, you can read them as for example
+`forall {x. p x}` using eta conversion.
 
 In a form such as `forall {x. p x}`, `p x` can be replaced by any boolean
 term using substitution for p, where p has the syntactic form
 `{z. <etc>}`.  Beta conversion (see above) replaces (substitutes) the
 name `x` for `z` throughout the body of the term used for `p`.
 
-Given a form such as `forall {x. p}`, it is not possible to substitute
+This is necessary because, given a form such as `forall {x. p}`, it is not possible to substitute
 for `p` in a way that has the variable `x` in the result.  The reason is
 that proper substitution automatically renames the `x` in `forall {x. p}`
 to something else if `x` is free in the term that replaces `p`.  This
-corresponds to "not free" restrictions on certain terms with
+expresses the same idea as "not free" restrictions on certain terms with
 quantifiers in first-order logics.
+
 ```
 forall {x. T}
 exists {x. T}
