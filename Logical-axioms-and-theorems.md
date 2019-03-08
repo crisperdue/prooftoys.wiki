@@ -81,14 +81,16 @@ often referred to as "eta conversion".
 
 ### Quantifier laws
 
-The equivalences in this list can serve to simplify expressions with
-quantifiers or to move quantifiers in or out.  Some of these contain
-expressions that may need more explaining.
+These laws all contain quantifiers, `forall`, `exists`, and `exists1`
+for "unique existence".  They need more explaining, but many simple
+theorems do not need them, so on a first reading it might make sense
+to postpone studying them.  On the other hand, they correspond closely
+to laws that exist in first-order logic, and that may help some readers.
 
-For example, in some of these theorems are terms such as `forall p`, that you
-would not see in first-order logic.  Where they
+Unlike first-order logic, in some of these theorems
+are terms such as `forall p`.  Where they
 exist in the list below, you can read them as for example
-`forall {x. p x}` using eta conversion.
+`forall {x. p x}` using eta conversion if you prefer.
 
 Also, in some of the theorem statements there are occurrences
 of the variable `A` in the scope of a bound variable.
@@ -98,19 +100,16 @@ Proper substitution automatically renames the `x` in `forall {x. A}`
 to something else if `x` is free in the term that replaces `A`, so you
 would not get the desired result. 
 
-
-such as `x` cannot contain any (free) occurrences of `x`, but if you see
-something like `p x` in the same spot, it can match a true/false expression
-that may contain `x`.
-
 On the other hand, in a form such as `forall {x. p x}`, `p x` can match any term
 with a true/false value.
 For example it can match `x + 0 = x`, though it does not look like it.
 The trick is that `x + 0 = x` is equivalent to `{z. z + 0 = z} x`.
 So substituting `{z. z + 0 = z}` for `p` and then using beta conversion
 (also a form of substitution, see above) results in `x + 0 = x` as desired.
+In fact there is no need to change `x` to `z`.  Even `{x. x + 0 = x}`
+works fine and is slightly simpler.
 
-This notation captures the same idea as informal notations such as
+This notation with `p x` captures the same idea as informal notations such as
 `∀ x. phi(x)` sometimes found in textbooks.
 
 ```
