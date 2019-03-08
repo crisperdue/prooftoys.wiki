@@ -133,6 +133,8 @@ This can be done anywhere in any formula (because axiom 4 is an equation).
 **Unbinding an equation**
 > _From:_ P = {x. A}<br>
 > _To:_ P x = A
+This is useful for converting a definition from the basic
+form to the usual form seen in first-order logics.
 
 **Universal quantifier introduction**
 > _From:_ A\
