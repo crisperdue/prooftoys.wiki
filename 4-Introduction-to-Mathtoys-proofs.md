@@ -125,8 +125,12 @@ with wffs.
 > _To:_ P x = A
 
 **Universal quantifier introduction**
-> _From:_ p x\
-> _To:_ forall {x. p x}
+> _From:_ A\
+> _To:_ forall {x. A}
 
 For these and more examples "live", see
 <http://prooftoys.org/introduction.html>.
+
+For a list of many logic theorems currently available
+in Prooftoys see the 
+[list of logical axioms and theorems](Logical-axioms-and-theorems).
