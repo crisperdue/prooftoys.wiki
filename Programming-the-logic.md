@@ -6,7 +6,8 @@ a formal parameter name) using a proved equation that has the same expression as
 
 The implementation of Rule R requires each of its input formulas to be justified either as an axiom or as a consequence of Rule R.  Thus in a fully safe language, only properly justified formulas would be identified as theorems.
 
-Even in JavaScript in a web browser, the fact that every proved formula has a justification means that the correctness of all theorems is auditable by tracing back through all of the justifications and replaying the inferences.
+Since every proved formula has a justification means that the correctness of all theorems is auditable by tracing back through all of the justifications and replaying the inferences.  This is not dependent
+on any guarantees of security in the JavaScript computing environment.
 
 ## Paths
 
