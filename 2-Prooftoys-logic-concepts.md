@@ -1,4 +1,4 @@
-# Mathtoys logic concepts
+# Prooftoys logic concepts
 
 #### Values
 
