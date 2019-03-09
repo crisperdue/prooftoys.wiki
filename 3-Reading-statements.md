@@ -1,6 +1,6 @@
-# Reading Mathtoys statements
+# Reading Prooftoys statements
 
-Reading this should help you interpret logical statements in Mathtoys.
+Reading this should help you interpret logical statements in Prooftoys.
 
 It assumes you are familiar with the concepts of classical logic, such as boolean values,
 boolean operators, functions, predicates, relations, quantifiers, and their meanings,
