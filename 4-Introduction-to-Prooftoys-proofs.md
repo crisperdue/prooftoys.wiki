@@ -1,6 +1,6 @@
-# About Mathtoys proofs
+# About Prooftoys proofs
 
-The logic underlying proofs in Mathtoys is Professor
+The logic underlying proofs in Mathtoys and Prooftoys is Professor
 Peter B. Andrews' Q<sub>0</sub>.  It has a very small number
 of primitive concepts, with one simple rule of inference,
 substitution embodied in an axiom schema, and three more
