@@ -2,7 +2,7 @@
 
 #### Values
 
-Mathtoys starts with boolean values (true and false written as T and
+Prooftoys starts with boolean values (true and false written as T and
 F), and individuals such as numbers, which you may enter as integers
 with an optional minus sign.  Beyond this, given any two types,
 functions from one to the other also constitute a type.  This results
