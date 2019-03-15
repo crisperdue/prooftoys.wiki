@@ -44,8 +44,9 @@ Using an equation like this on a sentence S results in a sentence of the form:
 
 > A ⇒ S'
 
-where S' is like S, but with an occurrence of A replaced by B.  (In more
-advanced cases where S contains "binders", there are some limitations on this.)
+where S' is like S, but with an occurrence of A replaced by B.  (_In more
+advanced cases where S contains "binders", there are some restrictions on
+the use of replacement._)
 
 ### Rewriting
 
@@ -63,11 +64,12 @@ in the example equation with `3 * x`, giving the textbook result.
 
 ## Sample proofs
 
-In this section are demonstrations of reasoning in the traditional form of
-Modus Ponens, and Modus Ponens under assumptions.  This should help you see
-how inference by replacement enables other traditional rules of inference
+In this section are demonstrations of using the Prooftoys logic to accomplish
+the same reasoning done by the traditional inference rules of Modus Ponens,
+and Modus Ponens under assumptions, as you might see in a
+textbook on logic.
 
-Here we use some of the logical notation of Mathtoys.  If the notation
+Here we use some of the logical notation of Prooftoys.  If the notation
 is unclear, consider reading some of the documentation on the
 logical language.
 
