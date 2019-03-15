@@ -25,7 +25,8 @@ working high school algebra problems.
 ## Documentation
 
 The Wiki pages are a good starting point for learning more about Prooftoys
-and its logic, such as [[next]].
+and its logic, such as the page on
+[Prooftoys Logic Concepts](https://github.com/crisperdue/prooftoys/wiki/2-Prooftoys-logic-concepts).
 
 ## Links
 
