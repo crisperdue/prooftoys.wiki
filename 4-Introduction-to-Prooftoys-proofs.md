@@ -24,34 +24,28 @@ you will understand perhaps 80% of Mathtoys inference steps.
 
 ## Inference by replacement and rewriting
 
-Mathtoys uses two forms of replacement: the primitive replacement rule
-of Q<sub>0</sub> (Rule R), and replacement under assumption(s), a derived rule
-of inference also described in the exposition of the Q<sub>0</sub> logic
-in Professor Andrews' text (Rule R').
-
-Rule R allows an arbitrary term appearing anywhere in a proof step to
-be replaced by another term proven to be always equal to it.  Equality
+Inference by replacement allows an arbitrary term appearing anywhere in a proof step to
+be replaced by another term known to be equal to it.  Equality
 applies to individuals, functions, predicates, et cetera, and also to
-boolean values.  So logical equivalence is a form of equality.
+boolean values.  Logical equivalence ("≡") is equality of truth values.
 
-Schematically, we can write the equality needed for use of Rule R as
+In the simplest case, we have an equation that is known to be true that looks like
 
 > A = B   (or A ≡ B)
 
-An occurrence of A in a proof step can be replaced by B anywhere.
+An occurrence of A in any proof step can be replaced by B anywhere it occurs.
 
-With Rule R', the equality applies under assumptions, and the needed
-fact or proof step has the schematic form:
+Alternatively we may have an equality that applies under assumptions, that
+looks something like:
 
 > A ⇒ (B = C) (or as before, A ⇒ (B ≡ C)
 
-Application of Rule R' to a sentence S results in a sentence of the form:
+Using an equation like this on a sentence S results in a sentence of the form:
 
 > A ⇒ S'
 
-where S' is like S, but with an occurrence of A replaced by B.  (Use of
-Rule R' is also restricted to ensure that occurrences of the same variable
-in the input equation continue to refer to the same variable in the result.)
+where S' is like S, but with an occurrence of A replaced by B.  (In more
+advanced cases where S contains "binders", there are some limitations on this.)
 
 ## Sample proofs
 
