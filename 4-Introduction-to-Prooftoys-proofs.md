@@ -62,6 +62,10 @@ The `y` can match with `3`, so we _substitute_ `3` for `y` in
 the commutative law, deducing that `x * 3 = 3 * x`.  Then we replace `x * 3`
 in the example equation with `3 * x`, giving the textbook result.
 
+In the actual Prooftoys system, axioms such as commutativity are expressed
+as conditionals, e.g. `R x => x * y = y * x`, so the rewriting is conditional,
+but the effect is essentially the same.
+
 ## Sample proofs
 
 In this section are demonstrations of using the Prooftoys logic to accomplish
