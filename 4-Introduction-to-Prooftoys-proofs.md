@@ -4,22 +4,22 @@ The logic underlying proofs in Mathtoys and Prooftoys is Professor
 Peter B. Andrews' Q<sub>0</sub>.  It has a very small number
 of primitive concepts, with one simple rule of inference,
 substitution embodied in an axiom schema, and three more
-axioms.  This is a very simple system, but the deductive steps
-are small and not convenient for the user.
+axioms.  This is a very simple system, but the fundamental deductive steps
+are small, so almost any proof needs many of these small steps.
 
 Proofs that you will actually work with in Mathtoys also use a small number
 of different concepts and operations, but usually you will work
 with operations that are at a higher level.  The higher-level
 deduction steps you use in a proof actually do their work using
 the low-level primitives, so the correctness of proofs in Mathtoys
-only relies on the implementation of the base-level primitives.
+only depends on correct use of the basic primitives.
 
 Most proof steps are of one of the following kinds, or combinations
 of a handful of these.  They are: _proving a tautology_; _substitution_;
-and _rewriting_ (which is pattern matching that generates a substitution,
-followed by substitution, and then replacement).
+and _rewriting_ (which combines finding a substitution and then replacing
+part of a statement with something equal to it).
 
-When you understand that Mathtoys uses pattern matching to find and
+When you understand how Mathtoys uses pattern matching to find and
 apply substitutions, and follows them with replacement using equations,
 you will understand perhaps 80% of Mathtoys inference steps.
 
