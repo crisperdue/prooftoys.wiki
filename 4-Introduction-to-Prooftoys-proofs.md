@@ -47,6 +47,20 @@ Using an equation like this on a sentence S results in a sentence of the form:
 where S' is like S, but with an occurrence of A replaced by B.  (In more
 advanced cases where S contains "binders", there are some limitations on this.)
 
+### Rewriting
+
+"Rewriting" is just a technical name for the kind of reasoning taught in
+every high school algebra textbook.  Writing the commutative law of multiplication
+as an equation `x * y = y * x`, and applying it to the term `x * 3` in
+an equation such as `5 * x = 2 * x + x * 3`, a textbook gets `5 * x = 2 * x + 3 * x`.
+This is exactly what rewriting does in Prooftoys.
+
+The first part of the rewriting here is to make `x * y` in the statement
+of the commutative law match the term `x * 3` in the example equation.
+The `y` can match with `3`, so we _substitute_ `3` for `y` in
+the commutative law, deducing that `x * 3 = 3 * x`.  Then we replace `x * 3`
+in the example equation with `3 * x`, giving the textbook result.
+
 ## Sample proofs
 
 In this section are demonstrations of reasoning in the traditional form of
