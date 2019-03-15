@@ -1,7 +1,7 @@
 
 ## About Prooftoys
 
-The core of [Mathtoys](http://mathtoys.org) is a 
+The core of [Mathtoys](http://mathtoys.org) is a Web-based,
 visual proof assistant based on [Alonzo Church's 
 simple type theory](http://plato.stanford.edu/entries/type-theory-church/)
 as developed by 
@@ -22,6 +22,11 @@ at http://prooftoys.org/.
 [Mathtoys](http://mathtoys.org) has an interface to Prooftoys tuned for
 working high school algebra problems.
 
+## Documentation
+
+The Wiki pages are a good starting point for learning more about Prooftoys
+and its logic, such as [[next]].
+
 ## Links
 
 For more information on Church's simple type theory one source
@@ -30,14 +35,12 @@ in Wikipedia.
 [This description](http://plato.stanford.edu/entries/type-theory-church/#ForBasEqu)
 of Andrews' formulation of type theory has more technical detail.
 
-The theorem provers [TPS and ETPS](http://gtps.math.cmu.edu/tps.html) are based
-on the same logic, and the 
-[HOL family](http://en.wikipedia.org/wiki/HOL_theorem_prover) of theorem provers
-are also based on simple type theory.
+The well-established [HOL family](http://en.wikipedia.org/wiki/HOL_theorem_prover)
+of theorem provers are also based on simple type theory, though there are
+significant differences as well, including major differences in the style
+of proofs they are designed to support.
 
 Project task tracking is in
-[Pivotal Tracker](https://www.pivotaltracker.com/projects/248279)
+[Pivotal Tracker](https://www.pivotaltracker.com/projects/248279), though
+currently much out of date.
 
-The Prooftoys web site is now hosting documentation and code by Ian Grant related
-to Hindley-Milner type inference, available at http://prooftoys.org/ian-grant/hm/.
-This has been done at his request since his own web site no longer exists.
