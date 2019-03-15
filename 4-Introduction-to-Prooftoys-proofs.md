@@ -1,15 +1,14 @@
-# About Prooftoys proofs
+# Introducing Prooftoys proofs
 
-The logic underlying proofs in Mathtoys and Prooftoys is Professor
-Peter B. Andrews' Q<sub>0</sub>.  It has a very small number
-of primitive concepts, with one simple rule of inference,
-substitution embodied in an axiom schema, and three more
+The logic underlying proofs in Mathtoys and Prooftoys has a very small number
+of primitive concepts, with one simple rule of inference
+and a bare handful of
 axioms.  This is a very simple system, but the fundamental deductive steps
 are small, so almost any proof needs many of these small steps.
 
 Proofs that you will actually work with in Mathtoys also use a small number
-of different concepts and operations, but usually you will work
-with operations that are at a higher level.  The higher-level
+of different concepts and operations, but they are at a higher level
+so you can reason in bigger but still understandable steps.  The higher-level
 deduction steps you use in a proof actually do their work using
 the low-level primitives, so the correctness of proofs in Mathtoys
 only depends on correct use of the basic primitives.
@@ -23,7 +22,7 @@ When you understand how Mathtoys uses pattern matching to find and
 apply substitutions, and follows them with replacement using equations,
 you will understand perhaps 80% of Mathtoys inference steps.
 
-## Inference by "replacement"
+## Inference by replacement and rewriting
 
 Mathtoys uses two forms of replacement: the primitive replacement rule
 of Q<sub>0</sub> (Rule R), and replacement under assumption(s), a derived rule
