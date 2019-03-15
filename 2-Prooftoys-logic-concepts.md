@@ -1,6 +1,6 @@
 # Prooftoys logic concepts
 
-#### Values
+## Values
 
 Prooftoys starts with boolean values (true and false written as T and
 F), and individuals such as numbers, which you may enter as integers
@@ -19,7 +19,7 @@ A collection of numbers is a function from individuals to booleans.  A
 sequence of numbers is a function from numbers to integers
 (individuals to individuals), and so on.
 
-#### Constants and variables
+## Constants and variables
 
 Variable names are a letter, optionally followed by an underscore and
 one or more digits.  Any digits display as a subscript on the
@@ -32,7 +32,7 @@ not including any alphanumerics, brackets, braces, parentheses, or
 "-".  Identifiers begin with an alphabetic character which must be
 followed by at least one alphanumeric.
 
-#### Expressions (terms)
+## Expressions (terms)
 
 Everything in Mathtoys is an individual, such as a number or a truth value,
 or it is a function.  Functions with boolean values are usually known as
@@ -43,7 +43,7 @@ relations.  You do not write down the types, but Mathtoys assigns
 types when it parses and analyzes expressions.
 
 <div style="display: none>
-#### Reasoning
+## Reasoning
 
 Substitution
 
@@ -51,7 +51,7 @@ Replacement
 
 Reduction (advanced)
 
-### Starting out
+### Getting started with Prooftoys
 
 #### Assuming a statement
 
