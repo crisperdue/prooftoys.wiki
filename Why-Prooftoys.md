@@ -2,17 +2,25 @@
 
 (Writing in progress.)
 
-The big reason why Prooftoys is that it is the only computer-based
+Prooftoys is the computer-based
 deductive system with an overriding design goal to be as easy
 and helpful as possible for
 a human being learning logic or mathematics or both, while also being
-a flexible and practical system for actually doing mathematical proofs.
+a flexible and practical system for doing simple mathematical proofs.
 
 ## Key points
 
 * Web-based delivery to the user
 
 * Highly responsive user interface
+
+* Friendly to high-school mathematics
+
+  * Heavily oriented toward rewriting
+
+  * Ground-up support for selecting terms by pointing
+
+  * Offers suggestions by matching
 
 * Inference rules friendly to basic high school math
 
