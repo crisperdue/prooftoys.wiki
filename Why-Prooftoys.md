@@ -10,27 +10,30 @@ a flexible and practical system for doing simple mathematical proofs.
 
 ## Key points
 
-* Web-based delivery to the user
+* Instant availability from any Internet-connected computer
 
 * Highly responsive user interface
 
 * Friendly to high-school mathematics
 
-  * Heavily oriented toward rewriting
+  * Solution of formal high-school math problems is based heavily on rewriting;
+    and Prooftoys directly supports this kind of rewriting.
 
-  * Ground-up support for selecting terms by pointing
+  * Ground-up support for selecting terms by pointing and selection in the UI
 
-  * Offers suggestions by matching
+  * Offers suggestions by matching selections with relevant rules
 
-* Inference rules friendly to basic high school math
+* Natural transition from rewriting as informally taught at high-school level
+  to precise, general, and useful reasoning.
 
 * User experience designed to minimize the need for memorization of
   quantities of inference rules and/or theorems.
 
-* Using mathematics as close to textbook descriptions as possible,
-  e.g. issues of division by zero.
+* The logic has been chosen to provide as short and straightforward path
+  as possible to the facts needed to work with real numbers and functions
+  on real numbers.
 
-* Reducing the number and complexity of concepts that must be learned
-  to use the system.
+* Uses mathematics that is as close to textbook descriptions as possible,
+  e.g. issues of division by zero.
 
 (**and so on, to be continued**)
