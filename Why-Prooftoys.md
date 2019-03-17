@@ -33,7 +33,12 @@ a flexible and practical system for doing simple mathematical proofs.
   as possible to the facts needed to work with real numbers and functions
   on real numbers.
 
-* Uses mathematics that is as close to textbook descriptions as possible,
-  e.g. issues of division by zero.
+* Presents the logic with a minimum of technical notation (e.g. type qualifiers
+  on variables), avoiding highly technical concepts such as proper classes
+  and nontrivial transformation of the surface language into an underlying logic.
+
+* Uses mathematics that is as close to textbook descriptions as possible.
+  For example Prooftoys presents real numbers with a predicate rather than
+  a type in a type theory, and division by zero does not result in a real number.
 
 (**and so on, to be continued**)
