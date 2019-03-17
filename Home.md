@@ -1,4 +1,4 @@
-Welcome to the prooftoys wiki!
+### Welcome to the Prooftoys wiki!
 
 Please see the other documents in the wiki for
 information about Prooftoys.  A table of contents
