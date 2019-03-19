@@ -8,7 +8,7 @@ as developed by
 [Peter Andrews](http://gtps.math.cmu.edu/andrews.html)
 under the name [Q<sub>0</sub>](http://en.wikipedia.org/wiki/Q_zero).
 Simple type theory is suitable for construction
-of most of mathematics, comparable to first-order
+of most of mathematics, comparable in this respect to first-order
 logic plus set theory.  It uses a minimum of
 simple, understandable concepts, expressing them with
 a handful of axioms and inference rules.
