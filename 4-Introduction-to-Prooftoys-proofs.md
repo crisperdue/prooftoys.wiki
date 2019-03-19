@@ -159,7 +159,15 @@ by repeated use of the fundamental rules of inference.
 
 This can be done anywhere in any formula.
 
-#### About substitution in Prooftoys
+#### Note on substitution
+
+In the simple cases, all forms of substitution above work in the
+way you might expect from examples in any high school math
+textbook.  There is a bit more to be said in cases where the
+\<body> or other term undergoing substitution contains "bound" variables
+of its own.
+
+For details on this see [link TBD](TBD).
 
 ### Other rules
 
