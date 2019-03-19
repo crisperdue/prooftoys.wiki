@@ -11,7 +11,12 @@ Simple type theory is suitable for construction
 of most of mathematics, comparable to first-order
 logic plus set theory.  It uses a minimum of
 simple, understandable concepts, expressing them with
-a handful of axioms and inference rules. 
+a handful of axioms and inference rules.
+
+Prooftoys uses a slightly different axiomatization than Q<sub>0</sub>,
+and will transition to definitions of boolean operators that
+directly expose their truth tables. But the theorems remain the
+same as in Q<sub>0</sub>.
 
 The software is designed to be highly interactive and delivered to users
 through the Web, so they can play with it instantly.
@@ -19,7 +24,7 @@ through the Web, so they can play with it instantly.
 There is a web site with pages for interacting with it
 at http://prooftoys.org/.
 
-[Mathtoys](http://mathtoys.org) has an interface to Prooftoys tuned for
+[Mathtoys](http://mathtoys.org) is an interface to Prooftoys tuned for
 working high school algebra problems.
 
 ## Documentation
