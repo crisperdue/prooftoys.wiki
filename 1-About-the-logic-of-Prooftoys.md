@@ -18,7 +18,7 @@ and will transition to definitions of boolean operators that
 directly expose their truth tables. But the theorems remain the
 same as in Q<sub>0</sub>.
 
-The software is designed to be highly interactive and delivered to users
+The software is highly interactive and delivered to users
 through the Web, so they can play with it instantly.
 
 There is a web site with pages for interacting with it
