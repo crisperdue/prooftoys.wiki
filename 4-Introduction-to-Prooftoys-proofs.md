@@ -167,7 +167,7 @@ textbook.  There is a bit more to be said in cases where the
 \<body> or other term undergoing substitution contains "bound" variables
 of its own.
 
-For details on this see [link TBD](TBD).
+For details on this see [link TBD](http://prooftoys.org/TBD).
 
 ### Other rules
 
