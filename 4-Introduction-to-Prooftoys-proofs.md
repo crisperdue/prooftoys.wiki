@@ -142,39 +142,43 @@ but that is a more advanced topic.
 Here are some useful derived rules of inference.  They are all implemented
 by repeated use of the fundamental rules of inference.
 
-**Substitution for free variable(s)**
+### Rules that do substitution
+
+#### Substitution for free variable(s)
 > _From:_ any proof step with one or more free variables\
 > _To:_ a similar proof step with arbitrary terms substituted for
 >    each variable. 
 
-**Universal instantiation**
+#### Universal instantiation
 > _From:_ forall {x. \<body>}
 > _To:_ \<body> with a term of your choice substituted for `x`.
 
-**Beta reduction (substitution into a function body)**
+#### Beta reduction (substitution into a function body)
 > _From:_ {x. \<body>} \<term>\
 > _To:_ the body, with \<term> substituted for `x` throughout
 
 This can be done anywhere in any formula.
 
-**Note on substitution in Prooftoys.** 
+#### About substitution in Prooftoys
 
-**Universal quantifier elimination**
+### Other rules
+
+#### Universal quantifier elimination
 > _From:_ forall {x. A}<br>
 > _To:_ A
 
-**Binding an equation**
+#### Binding an equation
 > _From:_ X = Y<br>
 > _To:_ {x. X} = {x. Y}
 
-**Unbinding an equation**
+#### Unbinding an equation
 > _From:_ P = {x. A}<br>
 > _To:_ P x = A
 
 This is useful for converting a definition from the basic
 form to the usual form seen in first-order logics.
 
-**Universal quantifier introduction**
+#### Universal quantifier introduction
 > _From:_ A\
 > _To:_ forall {x. A}
 
