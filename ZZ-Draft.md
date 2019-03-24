@@ -16,11 +16,23 @@ concepts.
 
 This paper summarizes the key characteristics of Prooftoys.
 
+### Current status
+
+Underlying logic
+Convenient layer
+Real numbers from classic axioms for fields, ordering and completeness
+Algebra problem-solving
+
+
 ### The logic
 
 Simple type theory
 
+### The real numbers
+
 ### Notation
+
+Avoiding presentation of types, using "ind".
 
 ### Rewriting
 
@@ -28,15 +40,20 @@ Explicit with equations and equivalences; implicit with theorems.
 
 ### Facts
 
+## User interface
+
+Selecting, drilling down.
+Viewing proofs
+
 ### Menu
 
 ### Matching
 
-### Comparison
+## Comparison with other tools
 
 Metamath, Mizar, (no tactic proofs)
 
-### Example of reasoning
+## Example of reasoning
 
 
 
