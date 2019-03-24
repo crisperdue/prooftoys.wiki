@@ -16,5 +16,23 @@ concepts.
 
 This paper summarizes the key characteristics of Prooftoys.
 
+### The logic
+
+Simple type theory
+
+### Notation
+
+### Rewriting
+
+Explicit with equations and equivalences; implicit with theorems.
+
+### Facts
+
+### Comparison
+
+Metamath, Mizar, (no tactic proofs)
+
+### Example of reasoning
+
 
 
