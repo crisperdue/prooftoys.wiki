@@ -34,11 +34,21 @@ Simple type theory
 
 Avoiding presentation of types, using "ind".
 
+## The implementation
+
+Axioms, definition, rule of inference.
+
+Derived rules of inference
+
 ### Rewriting
 
 Explicit with equations and equivalences; implicit with theorems.
 
+### Convenient inference
+
 ### Facts
+
+### Simplification
 
 ## User interface
 
