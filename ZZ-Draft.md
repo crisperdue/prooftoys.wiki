@@ -28,6 +28,10 @@ Explicit with equations and equivalences; implicit with theorems.
 
 ### Facts
 
+### Menu
+
+### Matching
+
 ### Comparison
 
 Metamath, Mizar, (no tactic proofs)
