@@ -27,7 +27,9 @@ This paper summarizes the system and its use.
 
 #### User interface
 
-Parsing . . . 
+- Logical kernel
+- Functions for derived rules
+- Parsing . . . 
 
 - Proof display with ability to "drill down" into steps to
   all levels of detail
