@@ -171,17 +171,25 @@ For details on this see [link TBD](http://prooftoys.org/TBD).
 
 ### Other rules
 
+In these rules `A` is a pattern that matches any boolean term.
+If it appears with a bound variable, e.g. `{x. A}`, A can contain `x`.
+
 #### Universal quantifier elimination
 > _From:_ forall {x. A}<br>
 > _To:_ A
+(This results from recognizing that `A` inside a binder is the
+same as `{x. A} x`, and applying modus ponens followed by a beta
+reduction.)
 
 #### Binding an equation
 > _From:_ X = Y<br>
 > _To:_ {x. X} = {x. Y}
+(Consequence of `{x. X] = {x. X}`, then replacing the second `X` with
+`Y`.
 
 #### Unbinding an equation
-> _From:_ P = {x. A}<br>
-> _To:_ P x = A
+> _From:_ g = {x. G}<br>
+> _To:_ g x = G
 
 This is useful for converting a definition from the basic
 form to the usual form seen in first-order logics.
@@ -189,6 +197,7 @@ form to the usual form seen in first-order logics.
 #### Universal quantifier introduction
 > _From:_ A\
 > _To:_ forall {x. A}
+(This is a one-step consequence of `forall {x. T}`.)
 
 For these and more examples "live", see
 <http://prooftoys.org/introduction.html>.
