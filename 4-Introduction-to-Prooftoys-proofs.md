@@ -171,15 +171,15 @@ For details on this see [link TBD](http://prooftoys.org/TBD).
 
 ### Other rules
 
-In these rules `A` is a pattern that matches any boolean term.
-If it appears with a bound variable, e.g. `{x. A}`, A can contain `x`.
+In these rules `B` is not a variable of the logic.  It is a pattern that matches any boolean term.
+If it appears with a bound variable, e.g. `{x. B}`, the term can contain `x`.
 
 #### Universal quantifier elimination
-> _From:_ forall {x. A}<br>
-> _To:_ A
+> _From:_ forall {x. B}<br>
+> _To:_ B
 
-(This results from recognizing that `A` inside a binder is the
-same as `{x. A} x`, and applying modus ponens followed by a beta
+(This results from recognizing that `B` inside a binder is the
+same as `{x. B} x`, and applying modus ponens followed by a beta
 reduction.)
 
 #### Binding an equation
@@ -197,8 +197,8 @@ This is useful for converting a definition from the basic
 form to the usual form seen in first-order logics.
 
 #### Universal quantifier introduction
-> _From:_ A\
-> _To:_ forall {x. A}
+> _From:_ B\
+> _To:_ forall {x. B}
 
 (This is a one-step consequence of `forall {x. T}`.)
 
