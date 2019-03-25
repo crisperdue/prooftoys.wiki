@@ -63,7 +63,22 @@ Viewing proofs
 
 Metamath, Mizar, (no tactic proofs)
 
-## Example of reasoning
+## Sample applications
+
+System is self-applied to implement derived rules of inference.
+
+Individuals aspire to relate better to mathematics.
+
+### Logic facts
+
+All from logical axioms.
+
+Some layering.
+
+### Real number facts
+
+From axioms of complete ordered fields.
+
 
 
 
