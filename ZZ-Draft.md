@@ -14,7 +14,7 @@ a less difficult learning process, including a high degree of compatibility
 with presentations of mathematical
 concepts in high school and lower-level college textbooks.
 
-This paper summarizes the key characteristics of Prooftoys.
+This paper summarizes the system and its use.
 
 ### Current status
 
