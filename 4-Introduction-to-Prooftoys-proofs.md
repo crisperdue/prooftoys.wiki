@@ -177,6 +177,7 @@ If it appears with a bound variable, e.g. `{x. A}`, A can contain `x`.
 #### Universal quantifier elimination
 > _From:_ forall {x. A}<br>
 > _To:_ A
+
 (This results from recognizing that `A` inside a binder is the
 same as `{x. A} x`, and applying modus ponens followed by a beta
 reduction.)
@@ -184,7 +185,8 @@ reduction.)
 #### Binding an equation
 > _From:_ X = Y<br>
 > _To:_ {x. X} = {x. Y}
-(Consequence of `{x. X] = {x. X}`, then replacing the second `X` with
+
+(Consequence of `{x. X} = {x. X}`, then replacing the second `X` with
 `Y`.
 
 #### Unbinding an equation
@@ -197,6 +199,7 @@ form to the usual form seen in first-order logics.
 #### Universal quantifier introduction
 > _From:_ A\
 > _To:_ forall {x. A}
+
 (This is a one-step consequence of `forall {x. T}`.)
 
 For these and more examples "live", see
