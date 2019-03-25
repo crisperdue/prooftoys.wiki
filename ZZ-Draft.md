@@ -16,13 +16,34 @@ concepts in high school and lower-level college textbooks.
 
 This paper summarizes the system and its use.
 
-### Current status
+### System structure
 
-- Underlying logic
-- Convenient layer
-- Real numbers from classic axioms for fields, ordering and completeness
-- Algebra problem-solving
+#### Mathematical content
 
+- Underlying logic with simple definition capability
+- Convenient layer of inference techniques and logic facts
+- Axioms for the real numbers as the complete ordered field
+- Convenient real number facts
+
+#### User interface
+
+Parsing . . . 
+
+- Proof display with ability to "drill down" into steps to
+  all levels of detail
+- Elision of assumptions and repeated left sides of equivalences
+
+#### Automation
+
+- Tautology checking
+- Simple one-way matching to find eligible rewrites
+- 
+
+#### Proof editing
+
+- "Point and click" selection -- of steps and arbitrary terms
+- 
+- Simple editing of existing proof, with deletion and inlining of details
 
 ### The logic
 
