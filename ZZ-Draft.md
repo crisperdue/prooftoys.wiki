@@ -10,18 +10,18 @@ and problem-solving.
 
 As a consequence, the design of Prooftoys has been
 driven by an overriding concern for simplicity and 
-an easy learning curve, including a high degree of compatibility
-with conventional textbook presentations of mathematical
-concepts.
+a less difficult learning process, including a high degree of compatibility
+with presentations of mathematical
+concepts in high school and lower-level college textbooks.
 
 This paper summarizes the key characteristics of Prooftoys.
 
 ### Current status
 
-Underlying logic
-Convenient layer
-Real numbers from classic axioms for fields, ordering and completeness
-Algebra problem-solving
+- Underlying logic
+- Convenient layer
+- Real numbers from classic axioms for fields, ordering and completeness
+- Algebra problem-solving
 
 
 ### The logic
