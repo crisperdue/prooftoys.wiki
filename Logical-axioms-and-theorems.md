@@ -124,9 +124,9 @@ forall {x. p x => q x} => (forall p => forall q)
 forall {x. p x => q x} => (exists p => exists q)
 forall {x. forall {y. p x y}} == forall {y. forall {x. p x y}}
 exists {x. exists {y. p x y}} == exists {y. exists {x. p x y}}
-forall {x. A | q x} == (A | forall q)
-exists {x. A & q x} == A & exists q
-forall {x. A => q x} == (A => forall q)
+forall {x. a | q x} == (a | forall q)
+exists {x. a & q x} == a & exists q
+forall {x. a => q x} == (a => forall q)
 forall {x. p} == p
 exists {x. p} == p
 forall {x. p x & q x} == forall p & forall q
