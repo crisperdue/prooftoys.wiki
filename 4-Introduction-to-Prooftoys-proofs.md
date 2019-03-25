@@ -187,7 +187,7 @@ reduction.)
 > _To:_ {x. X} = {x. Y}
 
 (Consequence of `{x. X} = {x. X}`, then replacing the second `X` with
-`Y`.
+`Y`.)
 
 #### Unbinding an equation
 > _From:_ g = {x. G}<br>
