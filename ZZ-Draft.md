@@ -25,21 +25,27 @@ This paper summarizes the system and its use.
 - Axioms for the real numbers as the complete ordered field
 - Convenient real number facts
 
-#### User interface
+#### Inference engine
 
+- Parsing
 - Logical kernel
 - Functions for derived rules
-- Parsing . . . 
+- Metadata
+- Fact registration and lookup
+- Tautology checking
+- Basic one-way matching to find eligible rewrites
+- Simplification
+
+Axioms apply to values of all types
+Varies slightly from Q0, but same theorems
+
+#### User interface
 
 - Proof display with ability to "drill down" into steps to
   all levels of detail
 - Elision of assumptions and repeated left sides of equivalences
 
 #### Automation
-
-- Tautology checking
-- Simple one-way matching to find eligible rewrites
-- 
 
 #### Proof editing
 
