@@ -16,16 +16,16 @@ concepts in high school and lower-level college textbooks.
 
 This paper summarizes the system and its use.
 
-### System structure
+# System structure
 
-#### Mathematical content
+## Mathematical content
 
 - Underlying logic with simple definition capability
-- Convenient layer of inference techniques and logic facts
+- Convenience layer of inference techniques and logic facts
 - Axioms for the real numbers as the complete ordered field
 - Convenient real number facts
 
-#### Inference engine
+## Inference engine
 
 - Parsing
 - Logical kernel
@@ -37,77 +37,75 @@ This paper summarizes the system and its use.
 - Simplification
 
 Axioms apply to values of all types
+
 Varies slightly from Q0, but same theorems
 
-#### User interface
+## User interface
 
 - Proof display with ability to "drill down" into steps to
   all levels of detail
 - Elision of assumptions and repeated left sides of equivalences
 
-#### Automation
+## Automation
 
-#### Proof editing
+## Proof editing
 
 - "Point and click" selection -- of steps and arbitrary terms
 - 
 - Simple editing of existing proof, with deletion and inlining of details
 
-### The logic
+# The logic
 
 Simple type theory
 
-### The real numbers
-
-### Notation
+## Notation
 
 Avoiding presentation of types, using "ind".
 
-## The implementation
+# The real numbers
+
+# The implementation
 
 Axioms, definition, rule of inference.
 
 Derived rules of inference
 
-### Rewriting
+## Rewriting
 
 Explicit with equations and equivalences; implicit with theorems.
 
-### Convenient inference
+## Convenient inference
 
-### Facts
+## Facts
 
-### Simplification
+## Simplification
 
-## User interface
+# User interface
 
 Selecting, drilling down.
 Viewing proofs
 
-### Menu
+## Menu
 
-### Matching
+## Matching
 
-## Comparison with other tools
-
-Metamath, Mizar, (no tactic proofs)
-
-## Sample applications
+# Sample applications
 
 System is self-applied to implement derived rules of inference.
 
 Individuals aspire to relate better to mathematics.
 
-### Logic facts
+## Logic facts
 
 All from logical axioms.
 
 Some layering.
 
-### Real number facts
+## Real number facts
 
 From axioms of complete ordered fields.
 
+# Comparison with other tools
 
-
+Metamath, Mizar, (no tactic proofs)
 
