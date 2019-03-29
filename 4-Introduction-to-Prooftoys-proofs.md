@@ -178,9 +178,7 @@ If it appears with a bound variable, e.g. `{x. B}`, the term can contain `x`.
 > _From:_ forall {x. B}<br>
 > _To:_ B
 
-(This results from recognizing that `B` inside a binder is the
-same as `{x. B} x`, and applying modus ponens followed by a beta
-reduction.)
+(Result of instantiating with `x`.)
 
 #### Binding an equation
 > _From:_ X = Y<br>
