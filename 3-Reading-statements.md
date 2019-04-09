@@ -54,12 +54,11 @@ With this definition it is true that `greater x y == y < x`.
 
 Compare this with set notation for a relation where we might have
 
-    greater = {<x, y> | y < x}
+    greater = {(x, y) | y < x}
 
 or similar.
 
 ## Quantifiers
-
 
 A typical statement with a universal quantifier has a form like:
 
