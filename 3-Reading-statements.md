@@ -60,7 +60,7 @@ or similar.
 
 ## Quantifiers
 
-Quantifiers are not primitive in this logic, and instead have definitions.
+
 A typical statement with a universal quantifier has a form like:
 
 > ∀ {x. p x}
@@ -69,8 +69,20 @@ and a typical existential statement looks something like:
 
 > ∃ {x. p x}
 
+**Explanation.** Quantifiers are not fundamental concepts in this logic.
+They are defined predicates that take an argument that is a collection.  
+The universal quantifier predicate
+is named `∀`, and the existential quantifier is named `∃`. 
+
+The term `{x. p x}` can be read as set notation, as something like
+"the collection of `x` that have the property `p`". 
+
+The boolean term `∀ {x. p x}` is true exactly if
+every possible value of `x` has property `p`.
+
+### Quantifiers without braces
+
 An expression of the form `{x. p x}` can be shortened to just `p`,
 and indeed in some situations you will see a statement such as:
 
 > ∃ p
-
