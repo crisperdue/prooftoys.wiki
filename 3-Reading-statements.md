@@ -1,4 +1,4 @@
-# Reading Prooftoys statements
+# Understanding the Prooftoys Language
 
 Reading this should help you interpret logical statements in Prooftoys.
 
@@ -8,16 +8,18 @@ and have at least some acquaintance with typical logic notation.
 
 ## Expression syntax
 
-Mathtoys notation is conventional in many ways, with several infix operators, each
+Mathtoys notation is fairly conventional.  It has infix operators, each
 having a certain precedence, unary operators, and calls to functions and predicates.
 For more details on all of this, see the [language summary](Language-Summary).
 
-Be aware that, except for functions declared with infix syntax, a function call
+One unusual point is that
+except for functions declared with infix syntax, a function call
 to `f` with argument `g x` is written as `f (g x)`.  The expression `f g x` represents
 a call to `f` with two argument, `g` and `x`.
 
 The logic is higher-order, so a variable can range over ordinary objects such as
-numbers, or it can range over predicates or functions.  Predicates
+numbers, or it can range over predicates or functions.
+As in most computer languages, predicates
 are treated as functions in Mathtoys, a predicate being a function whose value
 is boolean, either true (`T`) or false (`F`).
 
@@ -43,9 +45,9 @@ Similarly, a predicate that is true just for positive numbers could be defined a
 
     positive = {x. 0 < x}
 
-For predicates, the notation works very much like set notation.
+providing a conventional set notation.
 
-For a relation, the logic uses nested lambdas.
+For a relation (e.g. two argument predicate), the logic uses nested lambdas.
 So we define "greater than" in terms of "less than" like this:
 
     greater = {x. {y. y < x}}
