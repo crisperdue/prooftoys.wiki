@@ -75,7 +75,10 @@ In a browser environment, this file has to be included after including Markdown.
 
 This function returns a converter object that has two plugins registered on the postConversion plugin hook. One of them sanitizes the output HTML to only include a list of whitelisted HTML tags. The other one attempts to balance opening/closing tags to prevent leaking formating if the HTML is displayed in the browser.
 
-var converter = getSanitizingConverter(); document.write(converter.makeHtml("<script>alert(42);</script><b>bold"); // creates "alert(42);bold"
+```
+var converter = getSanitizingConverter();
+document.write(converter.makeHtml("<script>alert(42);</script><b>bold"); // creates "alert(42);bold"
+```
 
 #### On the server
 
@@ -188,11 +191,12 @@ Called after the user has clicked the "Blockquote" button (or pressed Ctrl-Q) an
 
 The name isn't 100% correct, as this hook is also called if a blockquote is removed using this button. Fine to chain (but probably unlikely to be used anyway).
 
-> ``` editor.hooks.chain("postBlockquoteCreation", function (text) { if (!/^>/.test(text)) return text; // the blockquote button was clicked to remove a blockquote -- no change
-> 
->     return text + "\n\nThe above blockquote is brought to you by PunyonDew(tm)\n\n"
-> });
-> ```
+```
+editor.hooks.chain("postBlockquoteCreation", function (text) {
+  if (!/^>/.test(text)) return text; // the blockquote button was clicked to remove a blockquote -- no change
+  return text + "\n\nThe above blockquote is brought to you by PunyonDew(tm)\n\n"
+});
+```
 
 `insertImageDialog`
 
@@ -200,8 +204,22 @@ When the user clicks the "add image" button, they usually get a little dialog to
 
 It does not make sense to chain functions on this hook.
 
-`editor.hooks.set("insertImageDialog", function (callback) { alert("Please click okay to start scanning your brain..."); setTimeout(function () { var prompt = "We have detected that you like cats. Do you want to insert an image of a cat?"; if (confirm(prompt)) callback("http://icanhascheezburger.files.wordpress.com/2007/06/schrodingers-lolcat1.jpg") else callback(null); }, 2000); return true; // tell the editor that we'll take care of getting the image url });`
+```
+editor.hooks.set("insertImageDialog", function (callback) {
+  alert("Please click okay to start scanning your brain...");
+  setTimeout(function () {
+    var prompt = "We have detected that you like cats. Do you want to insert an image of a cat?";
+    if (confirm(prompt)) 
+      callback("http://icanhascheezburger.files.wordpress.com/2007/06/schrodingers-lolcat1.jpg")
+    else callback(null);
+  }, 2000); return true; // tell the editor that we'll take care of getting the image url });
+```
 
 Note that you cannot call the callback directly from the hook; you have to wait for the current scope to be exited. If for any reason you want to return a link immediately, you'll have to use a 0ms timeout:
 
-`editor.hooks.set("insertImageDialog", function (callback) { setTimeout(function () { callback("http://example.com/image.jpg"); }, 0); return true; });`
+```
+editor.hooks.set("insertImageDialog", function (callback) {
+  setTimeout(function () {
+    callback("http://example.com/image.jpg");
+  }, 0); return true; });
+```
