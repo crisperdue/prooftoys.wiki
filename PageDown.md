@@ -43,7 +43,8 @@ Used in a regular browser environment, it provides a top-level object called Mar
 
 Markdown.Converter is a constructor that creates a converter object. Call this object's makeHtml method to turn Markdown into HTML:
 
-``` var converter = new Markdown.Converter();
+```
+var converter = new Markdown.Converter();
 
 document.write(converter.makeHtml("**I am bold!**"));
 ```
@@ -60,10 +61,11 @@ Markdown.HookCollection is a constructor that creates a very simple plugin hook 
 
 If you're using it in a CommonJS environment (we'll just assume Node.JS from now on), those two properties are the module's exports.
 
-> ``` var Converter = require("./Markdown.Converter").Converter; var converter = new Converter();
-> 
-> console.log(converter.makeHtml("**I am bold!**"));
-> ```
+```
+var Converter = require("./Markdown.Converter").Converter;
+var converter = new Converter();
+console.log(converter.makeHtml("**I am bold!**"));
+```
 
 ### Markdown.Sanitizer.js
 
@@ -203,4 +205,3 @@ It does not make sense to chain functions on this hook.
 Note that you cannot call the callback directly from the hook; you have to wait for the current scope to be exited. If for any reason you want to return a link immediately, you'll have to use a 0ms timeout:
 
 `editor.hooks.set("insertImageDialog", function (callback) { setTimeout(function () { callback("http://example.com/image.jpg"); }, 0); return true; });`
-
