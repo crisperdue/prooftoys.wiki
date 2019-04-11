@@ -131,13 +131,19 @@ Following is a list of the available plugin hooks.
 
 Called with the Markdown source as given to the converter's makeHtml object, should return the actual to-be-converted source. Fine to chain.
 
-`converter.hooks.chain("preConversion", function (text) { return "# Converted text follows\n\n" + text; // creates a level 1 heading });`
+```
+converter.hooks.chain("preConversion", function (text) {
+  return "# Converted text follows\n\n" + text; // creates a level 1 heading });
+```
 
 `postConversion`
 
 Called with the HTML that was created from the Markdown source. The return value of this hook is the actual output that will then be returned from makeHtml. This is where getSanitizingConverter (see above) registers the tag sanitzer and balancer. Fine to chain.
 
-`converter.hooks.chain("postConversion", function (text) { return text + "<br>\n**This is not bold, because it was added after the conversion**"; });`
+```
+converter.hooks.chain("postConversion", function (text) {
+  return text + "<br>\n**This is not bold, because it was added after the conversion**"; });
+```
 
 `plainLinkText`
 
@@ -167,7 +173,13 @@ If you are creating a new kind of block-level structure that can include other M
 
 As a contrived and simplified expample, let's say you're inventing fenced blockquotes, where blocks that are surrounded by lines with three quote characters in them are turned into block quotes. Such a thing could look like this:
 
-`converter.hooks.chain("preBlockGamut", function (text, runBlockGamut) { return text.replace(/^ {0,3}""" *\n((?:.*?\n)+?) {0,3}""" *$/gm, function (whole, inner) { return "<blockquote>" + runBlockGamut(inner) + "</blockquote>\n"; }); });`
+```
+converter.hooks.chain("preBlockGamut", function (text, runBlockGamut) {
+  return text.replace(/^ {0,3}""" *\n((?:.*?\n)+?) {0,3}""" *$/gm,
+                      function (whole, inner) { 
+                        return "<blockquote>" + runBlockGamut(inner) + "</blockquote>\n";
+                      }); });
+```
 
 The first editor in the demo page implements this.
 
