@@ -1,16 +1,16 @@
 # Introducing Prooftoys proofs
 
-The logic underlying proofs in Mathtoys and Prooftoys has a very small number
+The logic underlying proofs in Prooftoys (and Mathtoys) use a very small number
 of primitive concepts, with one simple rule of inference
 and a bare handful of
 axioms.  This is a very simple system, but the fundamental deductive steps
 are small, so almost any proof needs many of these small steps.
 
-Proofs that you will actually work with in Mathtoys also use a small number
+Proofs that you will actually work with also use a small number
 of different concepts and operations, but they are at a higher level
 so you can reason in bigger but still understandable steps.  The higher-level
 deduction steps you use in a proof actually do their work using
-the low-level primitives, so the correctness of proofs in Mathtoys
+the low-level primitives, so the correctness of proofs in Prooftoys
 only depends on correct use of the basic primitives.
 
 Most proof steps are of one of the following kinds, or combinations
@@ -29,9 +29,9 @@ be replaced by another term known to be equal to it.  Equality
 applies to individuals, functions, predicates, et cetera, and also to
 boolean values.  Logical equivalence ("≡") is equality of truth values.
 
-In the simplest case, we have an equation that is known to be true that looks like
+In the simplest case, we have an equality that is known to be true that looks like
 
-> A = B   (or A ≡ B)
+> A = B   (or A ≡ B is also an equality)
 
 An occurrence of A in any proof step can be replaced by B anywhere it occurs.
 
@@ -45,7 +45,7 @@ Using an equation like this on a sentence S results in a sentence of the form:
 > A ⇒ S'
 
 where S' is like S, but with an occurrence of A replaced by B.  (_In more
-advanced cases where S contains "binders", there are some restrictions on
+advanced cases where S contains "binders", there are some limitations on
 the use of replacement._)
 
 ### Rewriting
@@ -78,7 +78,7 @@ is unclear, consider reading some of the documentation on the
 logical language.
 
 Proof steps also often use the fact (a tautology) that any statement `A` in the logic
-is equivalent to <code>A ≡ T</code>.  So if a proved statement `A` occurs within
+is equivalent to `A ≡ T`.  So if a proved statement `A` occurs within
 another proved statement, the occurrence can be replaced with T.
 
 ### Modus Ponens
@@ -88,13 +88,15 @@ So if we have both:
 > (1) A<br>
 > (2) A ⇒ B
 
-We can replace the `A` in (2) with T, giving:
+We can replace the `A` in step 2 with T, giving:
 
 > ⊢ T ⇒ B
 
-equivalent to just:
+which is equivalent to just:
 
 > ⊢ B
+
+using the tautology (equation!) `(T => a) ≡ a`.
 
 ### Modus Ponens under assumptions
 
@@ -121,21 +123,12 @@ conditional on `A`.
 ## About the notation
 
 Before learning about more handy rules of inference, let's clarify
-a bit the notation being used here.
+a bit the notation in the next sections.
 
-Capital letters A, B, and C here are schemas to be replaced
-with terms with true/false values ("boolean" terms).  Letters
-f, g, and h are for functions.  Letters p and q are for predicates,
-which in the logic of Mathtoys / Prooftoys are simply functions
-that return true/false values.  The letters x, y, and z are for terms that
-represent simple values such as numbers that are not functions or predicates.
-
-Predicates can be viewed as collections of values, and
-our notation with braces ("`{x. \<whatever>}`") takes advantage of this.
-
-This logic also supports concepts such as collections of functions,
-functions that have functions as arguments and/or return values, and so on,
-but that is a more advanced topic.
+Capital letters A, B, and C here are not variables in the logic.
+They are pattern variables to be replaced with arbitrary boolean
+terms (with true/false values).  Capital letters X and Y are also
+pattern variables, for arbitrary terms of any type.
 
 ## More rules of inference
 
@@ -150,12 +143,12 @@ by repeated use of the fundamental rules of inference.
 >    each variable. 
 
 #### Universal instantiation
-> _From:_ forall {x. \<body>}
-> _To:_ \<body> with a term of your choice substituted for `x`.
+> _From:_ forall {x. A}\
+> _To:_ A with a term of your choice substituted for `x`.
 
 #### Beta reduction (substitution into a function body)
-> _From:_ {x. \<body>} \<term>\
-> _To:_ the body, with \<term> substituted for `x` throughout
+> _From:_ {x. A}  X\
+> _To:_ `A`, with term `X` substituted for `x` throughout
 
 This can be done anywhere in any formula.
 
@@ -164,15 +157,17 @@ This can be done anywhere in any formula.
 In the simple cases, all forms of substitution above work in the
 way you might expect from examples in any high school math
 textbook.  There is a bit more to be said in cases where the
-\<body> or other term undergoing substitution contains "bound" variables
+term undergoing substitution contains "bound" variables
 of its own.
 
 For details on this see [link TBD](http://prooftoys.org/TBD).
 
 ### Other rules
 
-In these rules `B` is not a variable of the logic.  It is a pattern that matches any boolean term.
-If it appears with a bound variable, e.g. `{x. B}`, the term can contain `x`.
+#### Self-equality
+> X = X
+
+The value of any expression is equal to itself.
 
 #### Universal quantifier elimination
 > _From:_ forall {x. B}<br>
@@ -197,8 +192,6 @@ form to the usual form seen in first-order logics.
 #### Universal quantifier introduction
 > _From:_ B\
 > _To:_ forall {x. B}
-
-(This is a one-step consequence of `forall {x. T}`.)
 
 For these and more examples "live", see
 <http://prooftoys.org/introduction.html>.
