@@ -128,3 +128,8 @@ An expression of the form `{x. p x}` can be shortened to just `p`,
 and in some situations you will see a statement such as:
 
 > ∃ p
+
+## Next steps
+
+At this point you are ready to introduce yourself
+to [proofs in Prooftoys](4+Introduction+to+Prooftoys+proofs).
