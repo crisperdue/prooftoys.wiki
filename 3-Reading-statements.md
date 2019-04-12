@@ -1,31 +1,24 @@
-# Understanding the Prooftoys Language
+# The Prooftoys Language
 
-Reading this should help you interpret logical statements in Prooftoys.
+## Statements and expressions
 
-It assumes you are familiar with the concepts of classical logic, such as boolean values,
+The language has only expressions, which are often referred to as _terms_.  A statement
+in the language is just an expression whose value is boolean, so either true or false.
+From an expression and the definitions of the names used in it, it is easy to tell if
+it has a boolean value and so can be interpreted as a statement.
+
+It assumes you are familiar with the concepts of boolean values,
 boolean operators, functions, predicates, relations, quantifiers, and their meanings,
 and have at least some acquaintance with typical logic notation.
 
 ## Expression syntax
 
-Mathtoys notation is fairly conventional.  It has infix operators, each
+The syntax is pretty conventional.  It has infix operators, each
 having a certain precedence, unary operators, and calls to functions and predicates.
-For more details on all of this, see the [language summary](Language-Summary).
+There are only three kinds of expressions: _atomic_ expressions, which are either
+a variable or a constant; function calls, which are either in function call form
+or infix form; and functional expressions.
 
-One unusual point is that
-except for functions declared with infix syntax, a function call
-to `f` with argument `g x` is written as `f (g x)`.  The expression `f g x` represents
-a call to `f` with two argument, `g` and `x`.
-
-The logic is higher-order, so a variable can range over ordinary objects such as
-numbers, or it can range over predicates or functions.
-As in most computer languages, predicates
-are treated as functions in Mathtoys, a predicate being a function whose value
-is boolean, either true (`T`) or false (`F`).
-
-Mathtoys does not currently provide a way to declare the type of a variable,
-but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
-predefined.
 
 ## Constants and variables
 
@@ -34,15 +27,35 @@ is an alphabetic character possibly followed by additional letters, digits, and
 underscores ("_").
 
 A name that is a single letter, optionally followed by an underscore and
-one or more digits, is a variable.  If there are any digits, they display as a subscript on the
+one or more digits, is a variable.  If there are any digits, they will display as a subscript on the
 identifier.  The names "T", "F", "R", and "e" are specially reserved
 for constants.
+
+Every variable has a type, such as boolean or individual.
+Prooftoys does not currently provide a way to declare the type of a variable,
+but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
+predefined.
 
 An operator name is a sequence of printing (currently ASCII) characters
 that are not letters or digits, brackets, braces, parentheses, or (".").
 
 There are also numeric literals, which are a sequence of digits optionally
 preceded by "-".  The "-" is an operator otherwise.
+
+For more details on the specific predefined names and more,
+see the [language summary](Language-Summary).
+
+## Function calls
+
+Infix.
+
+Function calls.
+
+One unusual point is that
+except for functions declared with infix syntax, a function call
+to `f` with argument `g x` is written as `f (g x)`.  The expression `f g x` represents
+a call to `f` with two argument, `g` and `x`.
+
 
 ## Functional expressions
 
