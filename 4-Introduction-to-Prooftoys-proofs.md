@@ -195,14 +195,18 @@ form to the usual form seen in first-order logics.
 
 ## Using what you have learned
 
-For a "live" list of theorems, with the axioms and definitions
-that support them, please 
-see http://prooftoys.org/real-number-facts.html.
+### Proofs of real number facts
+
+You can find a "live" list of basic facts about the real numbers and their proofs,
+with the axioms and definitions that support them, on the Prooftoys website at 
+http://prooftoys.org/real-number-facts.html.
 The page also gives access to the proof of each of the theorems.
+(Just click on the word "fact" or "theorem" in blue to the right of any
+item in the list!)
 
-For these and more examples "live", see
-<http://prooftoys.org/introduction.html>.
+### Logic examples
 
-For a list of many logic theorems currently available
-in Prooftoys see the 
-[list of logical axioms and theorems](Logical-axioms-and-theorems).
+For these and more examples "live", see <http://prooftoys.org/introduction.html>.
+
+For a list of additional theorems of pure logic currently available
+in Prooftoys see the [list of logical axioms and theorems](Logical-axioms-and-theorems).
