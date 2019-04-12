@@ -20,7 +20,7 @@ a variable or a constant; function calls, which are either in function call form
 or infix form; and functional expressions.
 
 
-## Constants and variables
+### Constants and variables
 
 The logic has two kinds of names: identifiers and operator names.  An identifier
 is an alphabetic character possibly followed by additional letters, digits, and
@@ -42,22 +42,38 @@ that are not letters or digits, brackets, braces, parentheses, or (".").
 There are also numeric literals, which are a sequence of digits optionally
 preceded by "-".  The "-" is an operator otherwise.
 
-For more details on the specific predefined names and more,
+
+### Operators and infix
+
+Constants named as operators are treated as infix operators, and
+infix expressions are parsed according to their precedence .
+The system also designates a few other constants such as `div` and `mod` as infix.
+For more details on the specific predefined names, precedences and more,
 see the [language summary](Language-Summary).
 
-## Function calls
+To suppress the infix nature of an operator, enclose just its name in parentheses,
+as in `(+)`.
 
-Infix.
+### Function calls
 
-Function calls.
+Calls to other functions, using a constant or variable name, or a functional expression
+(see below), use the ordinary function call syntax.
+In this syntax, to call a function `f` with argument `x`, write `f x`,
+where `f` could be any expresssion, though it should have a function
+as its value.  For example `R x` means "x is a real number".
+To call a function with more arguments, just write the expressions
+for all the arguments following the expression for the function, e.g.
+`log x 10`.
 
-One unusual point is that
-except for functions declared with infix syntax, a function call
-to `f` with argument `g x` is written as `f (g x)`.  The expression `f g x` represents
+Ordinary function calls have precedence over all infix operators,
+so `sin x / 2` means the same as `(sin x) / 2`.
+
+On the other hand, an expression `f g x` represents
 a call to `f` with two argument, `g` and `x`.
+Also be sure to be aware that a call
+to `f` with argument `g x` is written as `f (g x)`.
 
-
-## Functional expressions
+### Functional expressions
 
 Any expression can be enclosed in parentheses to guarantee its grouping, but
 an expression enclosed in brackets or braces always represents a function.
@@ -86,7 +102,7 @@ This is comparable to notation you might see else where, such as
 
     greater = {(x, y) | y < x}
 
-## Quantifiers
+### Quantifiers
 
 A typical statement with a universal quantifier has a form like:
 
