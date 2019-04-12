@@ -20,7 +20,7 @@ part of a statement with something equal to it).
 
 When you understand how Mathtoys uses pattern matching to find and
 apply substitutions, and follows them with replacement using equations,
-you will understand perhaps 80% of Mathtoys inference steps.
+you will understand at least 80% of Mathtoys inference steps.
 
 ## Inference by replacement and rewriting
 
@@ -192,6 +192,13 @@ form to the usual form seen in first-order logics.
 #### Universal quantifier introduction
 > _From:_ B\
 > _To:_ forall {x. B}
+
+## Using what you have learned
+
+For a "live" list of theorems, with the axioms and definitions
+that support them, please 
+see http://prooftoys.org/real-number-facts.html.
+The page also gives access to the proof of each of the theorems.
 
 For these and more examples "live", see
 <http://prooftoys.org/introduction.html>.
