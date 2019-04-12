@@ -47,36 +47,3 @@ predicates and relations.
 Mathtoys has variables of all types, including functions and
 relations.  You do not write down the types, but Mathtoys assigns
 types when it parses and analyzes expressions.
-
-<div style="display: none>
-## Reasoning
-
-Substitution
-
-Replacement
-
-Reduction (advanced)
-
-### Getting started with Prooftoys
-
-#### Assuming a statement
-
-#### Considering a term
-
-#### Tautologies
-
-### Rewriting
-
-#### Rewriting using an equation
-
-#### Rewriting without an equation
-
-### Working with assumptions
-
-### Higher-order matching
-
-### Special cases
-
-R5239 and R5239a
-
-</div>
