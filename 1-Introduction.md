@@ -16,6 +16,8 @@ uses the same engine as an assistant for solving basic
 high school algebra problems, with ready-made examples
 [on this page](http://mathtoys.org/equations.html).
 
+### Reading and learning more
+
 To understand more about what is going on with Prooftoys
 proofs and the Prooftoys system, you may want to read more of
 this series of Wiki pages.  See the table of contents on the right,
