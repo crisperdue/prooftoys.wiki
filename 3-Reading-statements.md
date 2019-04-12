@@ -37,7 +37,8 @@ but infers it.  Types of some constants such as `T`, `F`, and numeric literals, 
 predefined.
 
 An operator name is a sequence of printing (currently ASCII) characters
-that are not letters or digits, brackets, braces, parentheses, or (".").
+that are not letters or digits, brackets, braces, parentheses,
+colon (":") or (".").
 
 There are also numeric literals, which are a sequence of digits optionally
 preceded by "-".  The "-" is an operator otherwise.
