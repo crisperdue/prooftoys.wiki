@@ -1,19 +1,23 @@
 # Prooftoys logic concepts
 
-## Values
+## Values and types
 
-Prooftoys starts with boolean values (true and false written as T and
-F), and individuals such as numbers, which you may enter as integers
-with an optional minus sign.  Beyond this, given any two types,
-functions from one to the other also constitute a type.  This results
-in types for concepts found in most of mathematics, Including the
-usual predicates, sets, and relations.
+The fundamental types of things the logic works with are boolean values
+(true and false written as `T` and `F`), and individuals,
+which are everything else that is not a collection or function of some kind.
+At this time the individuals in Prooftoys are mostly numbers.
 
 The boolean operator "not", for example, is a function that maps from
 a boolean value to a boolean value.  The boolean operator "and" maps
 from a pair of boolean values to a boolean value.  The function that
 maps a number x to `x * x` maps from individuals (specifically numbers) to
 individuals.
+
+The logic also works with functions and collections.  In the Prooftoys logic
+collections are functions whose values are boolean. There are functions
+such as addition and multiplication whose inputs are individuals and whose
+outputs are individuals. There can also be functions that have functions
+as inputs and even functions or collections as outputs.
 
 A collection of numbers is a function from individuals to booleans.  A
 sequence of numbers is a function from numbers to integers
@@ -74,4 +78,3 @@ Reduction (advanced)
 R5239 and R5239a
 
 </div>
-
