@@ -5,15 +5,16 @@
 The fundamental types of things the logic works with are boolean values
 (true and false written as `T` and `F`), and individuals,
 which are everything else that is not a collection or function of some kind.
-At this time the individuals in Prooftoys are mostly numbers.
+At this time the individuals you will usually see in Prooftoys are numbers.
 
-The boolean operator "not", for example, is a function that maps from
+All values in the logic are boolean values, individuals, or functions
+of some kind.  The boolean operator "not", for example, is a function that maps from
 a boolean value to a boolean value.  The boolean operator "and" maps
 from a pair of boolean values to a boolean value.  The function that
 maps a number x to `x * x` maps from individuals (specifically numbers) to
 individuals.
 
-The logic also works with functions and collections.  In the Prooftoys logic
+In the Prooftoys logic
 collections are functions whose values are boolean. There are functions
 such as addition and multiplication whose inputs are individuals and whose
 outputs are individuals. There can also be functions that have functions
