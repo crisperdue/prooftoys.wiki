@@ -33,7 +33,7 @@ for constants.
 
 Every variable has a type, such as boolean or individual.
 Prooftoys does not currently provide a way to declare the type of a variable,
-but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
+but infers it.  Types of some constants such as `T`, `F`, and numeric literals, are
 predefined.
 
 An operator name is a sequence of printing (currently ASCII) characters
@@ -41,7 +41,6 @@ that are not letters or digits, brackets, braces, parentheses, or (".").
 
 There are also numeric literals, which are a sequence of digits optionally
 preceded by "-".  The "-" is an operator otherwise.
-
 
 ### Operators and infix
 
