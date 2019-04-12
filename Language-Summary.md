@@ -3,7 +3,7 @@
 
 The language is a computer-oriented notation for mathematical formulas. It allows variables for functions and predicates as well as individual values, so it is "higher-order". And it has notation for anonymous functions, see below.
 
-Except when using notation for hypotheses, the language is entirely based on expressions.  The parser and printer both support infix notation and precedence.  Internally though all functions take exactly one argument, so in an expression such as `x = y`, the `x = ` part represents a function that returns T exactly when given an argument that is equal to x.  In other words, functions are
+The language is entirely based on expressions.  The parser and printer both support infix notation and precedence.  Internally though all functions take exactly one argument, so in an expression such as `x = y`, the `x = ` part represents a function that returns T exactly when given an argument that is equal to x.  In other words, functions are
 "[curried](http://en.wikipedia.org/wiki/)".
 
 ## Special characters
