@@ -25,25 +25,4 @@ a relation.
 There can also be functions that have functions
 as inputs and even functions or collections as outputs.
 
-## Constants and variables
-
-Variable names are a letter, optionally followed by an underscore and
-one or more digits.  Any digits display as a subscript on the
-identifier.  The names "T", "F", "R", and "e" are reserved
-for constants.
-
-Aside from the reserved special names, a constant is named by an
-identifier, or by a sequence of printing (currently ASCII) characters
-not including any alphanumerics, brackets, braces, parentheses, or
-"-".  Identifiers begin with an alphabetic character which must be
-followed by at least one alphanumeric.
-
-## Expressions (terms)
-
-Everything in Mathtoys is an individual, such as a number or a truth value,
-or it is a function.  Functions with boolean values are usually known as
-predicates and relations.
-
-Mathtoys has variables of all types, including functions and
-relations.  You do not write down the types, but Mathtoys assigns
-types when it parses and analyzes expressions.
+The next step is [Reading statements](3 Reading statements).
