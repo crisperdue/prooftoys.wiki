@@ -59,23 +59,21 @@ a call to `f` with two argument, `g` and `x`.
 
 ## Functional expressions
 
-Mathtoys has lambda expressions, but uses a notation with brackets and braces rather
-than the greek lambda character.  For example a definition of a function that squares
-a number looks like:
+Any expression can be enclosed in parentheses to guarantee its grouping, but
+an expression enclosed in brackets or braces always represents a function.
+For example a definition of a function that squares
+a number might look like:
 
     square = [x. x * x]
-
-
-**Note:** Brackets and braces are parsed exactly the same, but Mathtoys
-_displays all functions and predicates_  using **braces**, e.g. `{x. x * x}`.
-
-In lambda notation this would be `square = λx. x * x`.
 
 Similarly, a predicate that is true just for positive numbers could be defined as:
 
     positive = {x. 0 < x}
 
 providing a conventional set notation.
+
+**Note:** Brackets and braces are parsed exactly the same, but Prooftoys
+_displays all functions and predicates_  using **braces**, e.g. `{x. x * x}`.
 
 For a relation (e.g. two argument predicate), the logic uses nested lambdas.
 So we define "greater than" in terms of "less than" like this:
@@ -84,11 +82,9 @@ So we define "greater than" in terms of "less than" like this:
 
 With this definition it is true that `greater x y == y < x`.
 
-Compare this with set notation for a relation where we might have
+This is comparable to notation you might see else where, such as
 
     greater = {(x, y) | y < x}
-
-or similar.
 
 ## Quantifiers
 
@@ -102,8 +98,8 @@ and a typical existential statement looks something like:
 
 **Explanation.** Quantifiers are not fundamental concepts in this logic.
 They are defined predicates that take an argument that is a collection.  
-The universal quantifier predicate
-is named `∀`, and the existential quantifier is named `∃`. 
+The universal quantifier predicate is named `forall` and displayed as `∀`.
+The existential quantifier is named `exists` and displayed as `∃`.
 
 The term `{x. p x}` can be read as set notation, as something like
 "the collection of `x` that have the property `p`". 
@@ -114,6 +110,6 @@ every possible value of `x` has property `p`.
 ### Quantifiers without braces
 
 An expression of the form `{x. p x}` can be shortened to just `p`,
-and indeed in some situations you will see a statement such as:
+and in some situations you will see a statement such as:
 
 > ∃ p
