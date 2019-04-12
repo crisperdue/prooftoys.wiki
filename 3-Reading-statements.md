@@ -27,6 +27,23 @@ Mathtoys does not currently provide a way to declare the type of a variable,
 but infers it.  Types of some literals such as `T`, `F`, and numeric literals, are
 predefined.
 
+## Constants and variables
+
+The logic has two kinds of names: identifiers and operator names.  An identifier
+is an alphabetic character possibly followed by additional letters, digits, and
+underscores ("_").
+
+A name that is a single letter, optionally followed by an underscore and
+one or more digits, is a variable.  If there are any digits, they display as a subscript on the
+identifier.  The names "T", "F", "R", and "e" are specially reserved
+for constants.
+
+An operator name is a sequence of printing (currently ASCII) characters
+that are not letters or digits, brackets, braces, parentheses, or (".").
+
+There are also numeric literals, which are a sequence of digits optionally
+preceded by "-".  The "-" is an operator otherwise.
+
 ## Functional expressions
 
 Mathtoys has lambda expressions, but uses a notation with brackets and braces rather
