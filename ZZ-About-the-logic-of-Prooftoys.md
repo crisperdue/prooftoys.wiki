@@ -18,21 +18,6 @@ and will transition to definitions of boolean operators that
 directly expose their truth tables. But the theorems remain the
 same as in Q<sub>0</sub>.
 
-The software is highly interactive and delivered to users
-through the Web, so they can play with it instantly.
-
-There is a web site with pages for interacting with it
-at http://prooftoys.org/.
-
-[Mathtoys](http://mathtoys.org) is an interface to Prooftoys tuned for
-working high school algebra problems.
-
-## Documentation
-
-The Wiki pages are a good starting point for learning more about Prooftoys
-and its logic, such as the page on
-[Prooftoys Logic Concepts](https://github.com/crisperdue/prooftoys/wiki/2-Prooftoys-logic-concepts).
-
 ## Links
 
 For more information on Church's simple type theory one source
