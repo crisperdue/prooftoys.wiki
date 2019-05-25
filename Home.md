@@ -1,7 +1,7 @@
-## Welcome to the Prooftoys wiki!
+## Welcome to the Prooftoys wiki
 
-Please see the other documents in the wiki for
-information about Prooftoys.  A table of contents
-is to your right.
+Most user-oriented documentation for Prooftoys
+is on the main website at http://prooftoys.org/.
 
-You might start with the [Introduction](1+Introduction).
+This Wiki contains miscellaneous notes, some work in
+progress, and some technical information.
