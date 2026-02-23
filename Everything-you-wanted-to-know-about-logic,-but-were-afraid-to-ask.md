@@ -61,6 +61,28 @@ Indeed Prooftoys has a proof of this fact internally, and you can access it thro
 the "fact lookup" menu item.  (You can skip the `R x` and `R y` and just enter `x * y = 0 == (x = 0 | y = 0)`.)
 Unfortunately, the current internal proof is not so well organized.
 
+**Q:** How do I formally prove that two functions (or sets) are strictly equal (Function Extensionality)?
+*Context:* Suppose I define two functions: `double = {x. x + x}` and `timesTwo = {x. 2 * x}`. Since I can easily prove `x + x = 2 * x` algebraically, how do I "lift" that proof to conclude the absolute equality of the functions themselves: `double = timesTwo`?
+
+**A:** I'm so glad you asked. 😉
+
+In Prooftoys the key to this is the fact that:
+
+```f = g == ∀{x. f x = g x}```
+
+It is one of the 5 axioms of Peter Andrews' system Q0, on which Prooftoys is based.
+Indeed he calls it the Axiom of Extensionality.
+
+**Q:** How do I rewrite or substitute an expression that is "trapped" inside a bound variable (like an `exists` or `forall`)?
+
+**A:** The basic idea here is to use what is known as "higher-order matching" to convert the "trapped" expression
+into the form `{x. ... } x`.  Many quantifier laws look like ` ... ∀{x. p x} ... `.  Substituting for `p`
+makes it possible to overcome the trap.  _(examples and details needed)_.
+
+**Q:** Suppose I have a working assumption like `exists {k. NN k & n = 2 * k + 1}`. I also independently proved the algebraic fact that `R k => 2 * k + 1 = (k + 1)^2 - k^2`. What is the most elegant "Prooftoys way" to substitute that algebraic identity inside the existential quantifier to get `exists {k. NN k & n = (k + 1)^2 - k^2}`?
+
+**A:** _TBD_
+
 **Q:** Can I embed Latex in this wiki page?
 
 **A:** Yes, e.g.
