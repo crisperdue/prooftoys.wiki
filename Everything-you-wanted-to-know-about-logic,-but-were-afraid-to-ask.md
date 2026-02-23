@@ -59,12 +59,7 @@ and finally combining it with the result that proves the conditional in the othe
 
 Indeed Prooftoys has a proof of this fact internally, and you can access it through
 the "fact lookup" menu item.  (You can skip the `R x` and `R y` and just enter `x * y = 0 == (x = 0 | y = 0)`.)
-Unfortunately, the current proof is not so well organized.
-
-
-
-
-
+Unfortunately, the current internal proof is not so well organized.
 
 **Q:** Can I embed Latex in this wiki page?
 
