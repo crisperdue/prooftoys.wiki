@@ -31,6 +31,20 @@
 
 <img width="332" height="300" alt="Screenshot 2026-02-22 at 16 53 07" src="https://github.com/user-attachments/assets/cdda5496-de64-4446-a9bc-8a507751ffee" />
 
+**Q:** How can I structure a mathematical proof by cases in Prooftoys?
+
+*Context:* For instance, we know the zero-product property: `R x & R y => (x * y = 0 == (x = 0 | y = 0))`. How do we prove some conclusion `C` for both cases and merge them back to conclude the proof?
+
+**A:** The core idea is to use the propositional fact that `(A => C) & (B => C) => A | B => C`.
+
+The standard approach is to prove `A => C` and prove `B => C`, then use the "and" rule,
+which takes both of these proved statements as inputs and yields `(A => C) & (B => C)`.
+We then apply _modus ponens_ (or something like it) to this to get `A | B => C`.
+Very commonly we know that `A | B` is true, so we can rewrite `A | B => C` to
+`T => C`, which simplifies to just `C`.
+
+
+
 **Q:** Can I embed Latex in this wiki page?
 
 **A:** Yes, e.g.
