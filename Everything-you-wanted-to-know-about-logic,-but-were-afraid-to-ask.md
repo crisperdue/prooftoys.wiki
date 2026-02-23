@@ -27,6 +27,10 @@
 
     In the Basic menu choose to use "definition of add2".  This will yield `a + 1 + 2`, and the proof builder will automatically simplify to `a + 3`.
 
+    The assumption `R a` gets added any time the reasoning relies on some property of real numbers.  It comes for free, and you don't have a choice.  The resulting proof looks like this:
+
+<img width="332" height="300" alt="Screenshot 2026-02-22 at 16 53 07" src="https://github.com/user-attachments/assets/cdda5496-de64-4446-a9bc-8a507751ffee" />
+
 **Q:** Can I embed Latex in this wiki page?
 
 **A:** Yes, e.g.
