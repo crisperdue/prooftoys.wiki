@@ -22,12 +22,10 @@
 
     In the text box enter `add2 (a + 1)`.
 
+    Now select (the right-hand) `add2 (a + 1)` in the last step,
+    then:
 
-With no text selected, choose 
-
-Then 
-
-
+    In the Basic menu choose to use "definition of add2".  This will yield `a + 1 + 2`, and the proof builder will automatically simplify to `a + 3`.
 
 **Q:** Can I embed Latex in this wiki page?
 
