@@ -1,0 +1,36 @@
+# Questions and answers about logic and Prooftoys in particular
+
+**Q:** How could I prove `∀ {a. R a => add2 (a + 1) = a + 3}`, given that `add2 = {a. a + 2}`?
+
+**A:** Great question.  Answer in two parts:
+
+1. It is usually easier to prove a "forall" formula by proving it first without the quantifier, then wrapping it in the quantifier.  The wrapping is known as "universal generalization".  (Sorry about the jargon.)
+
+    In the proof builder, select the whole step, then in the "Basic" menu ask for
+
+    ```[A] to [∀{v. A}]```
+
+2. Proving `R a => add (a + 1) = a + 3 given that `add2 = {a. a + 2}`
+
+    The first two steps don't transform anything, so don't select anything!
+
+    In the "More" menu choose "define a name".
+
+    In the text box enter: `add2 = {a. a + 2}`.  Or equally well you could enter `add2 a = a + 2`.
+
+    In the Basic menu choose "consider (A = A)".
+
+    In the text box enter `add2 (a + 1)`.
+
+
+With no text selected, choose 
+
+Then 
+
+
+
+**Q:** Can I embed Latex in this wiki page?
+
+**A:** Yes, e.g.
+
+> $a^2 + b^2 = c^2$
