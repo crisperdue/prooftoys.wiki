@@ -33,7 +33,7 @@
 
 **Q:** How can I structure a mathematical proof by cases in Prooftoys?
 
-*Context:* For instance, we know the zero-product property: `R x & R y => (x * y = 0 == (x = 0 | y = 0))`. How do we prove some conclusion `C` for both cases and merge them back to conclude the proof?
+*Context:* For instance, it is true that `R x & R y & (x = 0 | y = 0) => x * y = 0`. How do we prove some conclusion `C` for both cases and merge them back to conclude the proof?
 
 **A:** The core idea is to use the propositional fact that `(A => C) & (B => C) => A | B => C`.
 
@@ -42,6 +42,27 @@ which takes both of these proved statements as inputs and yields `(A => C) & (B 
 We then apply _modus ponens_ (or something like it) to this to get `A | B => C`.
 Very commonly we know that `A | B` is true, so we can rewrite `A | B => C` to
 `T => C`, which simplifies to just `C`.
+
+You can see here that `A` and `B` look more like `R x & R y & ... A` and
+`R x & R y & ... B`.  Prooftoys offers a procedure that splits out assumptions
+like `R x` and `R y` from other assumptions so you don't have to deal with
+all of the details.
+
+**Q:** How about the full zero-product property, that  `R x & R y => (x * y = 0 == (x = 0 | y = 0))`?
+
+This one builds on the previous example.
+
+It can be neatly attacked by proving that `R x & R y & x != 0 & y != 0 => x * y != 0`,
+converting that to the equivalent `R x & R y => (x != 0 & y != 0 => x * y != 0)`,
+rearranging this with some famous propositional facts (contraposition and de Morgan's laws),
+and finally combining it with the result that proves the conditional in the other direction.
+
+Indeed Prooftoys has a proof of this fact internally, and you can access it through
+the "fact lookup" menu item.  (You can skip the `R x` and `R y` and just enter `x * y = 0 == (x = 0 | y = 0)`.)
+Unfortunately, the current proof is not so well organized.
+
+
+
 
 
 
