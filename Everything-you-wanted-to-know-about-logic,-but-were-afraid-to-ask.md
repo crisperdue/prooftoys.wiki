@@ -58,7 +58,7 @@ rearranging this with some famous propositional facts (contraposition and de Mor
 and finally combining it with the result that proves the conditional in the other direction.
 
 Indeed Prooftoys has a proof of this fact internally, and you can access it through
-the "fact lookup" menu item.  (You can skip the `R x` and `R y` and just enter `x * y = 0 == (x = 0 | y = 0)`.)
+the "fact lookup" menu item.  (You can skip entering the `R x` and `R y` and just type `x * y = 0 == (x = 0 | y = 0)`.)
 Unfortunately, the current internal proof is not so well organized.
 
 **Q:** How do I formally prove that two functions (or sets) are strictly equal (Function Extensionality)?
@@ -71,13 +71,14 @@ In Prooftoys the key to this is the fact that:
 ```f = g == ∀{x. f x = g x}```
 
 It is one of the 5 axioms of Peter Andrews' system Q0, on which Prooftoys is based.
-Indeed he calls it the Axiom of Extensionality.
+This is the Q0 Axiom of Extensionality.
 
 **Q:** How do I rewrite or substitute an expression that is "trapped" inside a bound variable (like an `exists` or `forall`)?
 
-**A:** The basic idea here is to use what is known as "higher-order matching" to convert the "trapped" expression
-into the form `{x. ... } x`.  Many quantifier laws look like ` ... ∀{x. p x} ... `.  Substituting for `p`
-makes it possible to overcome the trap.  _(examples and details needed)_.
+**A:** You can't substitute for `x` if `x` is the bound variable, but in many cases `x` can be in the result
+of the substitution.  Many quantifier laws look like ` ... ∀{x. p x} ... `, and it is fine to substitute for `p`.
+You can substitute something like `{x. ... }` for `p` and apply the function to `x`, giving a result with `x`
+in it.
 
 **Q:** Suppose I have a working assumption like `exists {k. NN k & n = 2 * k + 1}`. I also independently proved the algebraic fact that `R k => 2 * k + 1 = (k + 1)^2 - k^2`. What is the most elegant "Prooftoys way" to substitute that algebraic identity inside the existential quantifier to get `exists {k. NN k & n = (k + 1)^2 - k^2}`?
 
