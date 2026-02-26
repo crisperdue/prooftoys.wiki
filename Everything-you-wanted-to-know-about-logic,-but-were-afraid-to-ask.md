@@ -82,7 +82,8 @@ in it.
 
 **Q:** Suppose I have a working assumption like `exists {k. NN k & n = 2 * k + 1}`. I also independently proved the algebraic fact that `R k => 2 * k + 1 = (k + 1)^2 - k^2`. What is the most elegant "Prooftoys way" to substitute that algebraic identity inside the existential quantifier to get `exists {k. NN k & n = (k + 1)^2 - k^2}`?
 
-**A:** _TBD_
+**A:** It looks like the logic supports this well, but the current user interface is useless to anyone but myself.
+To Be Determined.
 
 **Q:** Can I embed Latex in this wiki page?
 
