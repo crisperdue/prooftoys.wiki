@@ -11,7 +11,7 @@
   - Operating on both sides of equations
   - Cancellation
   - Simultaneous equation solving
-  - --plus--?
+  - Basic algebra manipulations (normal forms, factors, denominators, ... )
 - Joining steps
 - Forward reasoning
 - Arranging and moving terms
@@ -24,6 +24,7 @@
   - Organizing, e.g. adding asms, grouping, dropping irrelevant ones
   - Tactical, e.g. prep for forward reasoning
 - Equation management
+  - Rewriting with equality laws
   - Introducing and removing `T`
   - bindEqn
   - applyBoth, applyToBoth
@@ -36,3 +37,4 @@
   - Assert without proof
 - Convenient combinations
   - Cases
+  - Biconditionals
