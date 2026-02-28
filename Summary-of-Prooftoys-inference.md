@@ -2,16 +2,31 @@
 
 - Rewriting\
     With facts and steps
+- Tautologies and tautology instances
+- Substitution and renaming\
+  - Explicit substitution
+  - Function application
+  - Quantifier instantiation
 - Algebra-specific reasoning
+  - Operating on both sides of equations
+  - Cancellation
+  - Simultaneous equation solving
+  - --plus--?
 - Joining steps
 - Forward reasoning
+- Arranging and moving terms
 - Simplification
+- Quantifier management
+  - Introduction and elimination
+  - Transformation by higher-order rewriting
 - Assumption management
   - Background, e.g. closure properties
   - Organizing, e.g. adding asms, grouping, dropping irrelevant ones
   - Tactical, e.g. prep for forward reasoning
-- Combinations
-  - e.g. bindEqn
+- Equation management
+  - Introducing and removing `T`
+  - bindEqn
+  - applyBoth, applyToBoth
 - Functions / lambda / `{x. ... }`
   - Apply a function to argument(s), or
   - Convert a term to a function call (`{x. ... } <term>`)
@@ -19,3 +34,5 @@
   - Look up fact
   - Define a name
   - Assert without proof
+- Convenient combinations
+  - Cases
