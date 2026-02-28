@@ -8,7 +8,7 @@
 - Tautologies and tautology instances
 
 - Substitution and renaming
-  - Explicit substitution
+  - User-specified substitution
   - Function application by substitution
   - Quantifier instantiation
 
