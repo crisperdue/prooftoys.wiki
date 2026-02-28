@@ -1,9 +1,11 @@
 # Prooftoys inferences
 
-- Rewriting\
-    With facts and steps
+- Rewriting
+
+  With facts and steps
+
 - Tautologies and tautology instances
-- Substitution and renaming\
+- Substitution and renaming
   - Explicit substitution
   - Function application
   - Quantifier instantiation
@@ -21,7 +23,7 @@
   - Transformation by higher-order rewriting
 - Assumption management
   - Background, e.g. closure properties
-  - Organizing, e.g. adding asms, grouping, dropping irrelevant ones
+  - Organizing, e.g. adding, grouping, dropping when irrelevant
   - Tactical, e.g. prep for forward reasoning
 - Equation management
   - Rewriting with equality laws
