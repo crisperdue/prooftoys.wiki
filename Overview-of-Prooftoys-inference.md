@@ -2,14 +2,14 @@
 
 - Rewriting
 
-  - Characteristic operation combining substitution and replacement
+  - Combines substitution and replacement
   - Enables any fact or proof step to work like an inference rule
 
 - Tautologies and tautology instances
 
 - Substitution and renaming
   - Explicit substitution
-  - Function application
+  - Function application by substitution
   - Quantifier instantiation
 
 - Arranging and moving terms
@@ -49,7 +49,7 @@
   - Converting to standard forms
 
 - Specials
-  - Look up fact
+  - Look up a fact
   - Define a name
   - Assert without proof
 
