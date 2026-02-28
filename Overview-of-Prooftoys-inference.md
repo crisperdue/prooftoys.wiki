@@ -15,7 +15,7 @@
 - Arranging and moving terms
 
 - Combining steps
-  - "And" introduction and company
+  - "And" introduction and friends
 
 - Forward reasoning
   - Modus ponens and friends
