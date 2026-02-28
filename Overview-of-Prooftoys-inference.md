@@ -15,7 +15,7 @@
 - Arranging and moving terms
 
 - Combining steps
-  - "And" introduction and friends
+  - "And" introduction and friends (replaceT, replaceT0)
 
 - Forward reasoning
   - Modus ponens and friends
@@ -25,6 +25,7 @@
 
 - Quantifier management
   - Introduction and elimination
+  - Decreasing scope
   - Transformation by higher-order rewriting
 
 - Assumption management
@@ -49,7 +50,7 @@
   - Solving simultaneous equations
   - Converting to standard forms
 
-- Specials
+- Utilities
   - Look up a fact
   - Define a name
   - Assert without proof
@@ -57,3 +58,8 @@
 - Convenient combinations
   - Cases
   - Biconditionals, etc.
+
+- Special situations
+  - Enter a proof goal statement (empty proof only)
+  - State an algebra problem
+
