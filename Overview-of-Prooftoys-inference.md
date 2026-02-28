@@ -15,12 +15,13 @@
 - Arranging and moving terms
 
 - Combining steps
+  - "And" introduction and company
 
 - Forward reasoning
   - Modus ponens and friends
 
 - Simplification
-  - Automatically applies selected rewrite rules
+  - Automatically applies certain rewrite rules
 
 - Quantifier management
   - Introduction and elimination
