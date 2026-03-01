@@ -1,7 +1,6 @@
 # Prooftoys inferences
 
 - Rewriting
-
   - Combines substitution and replacement
   - Enables any fact or proof step to work like an inference rule
 
@@ -24,9 +23,9 @@
   - Automatically applies certain rewrite rules
 
 - Quantifier management
-  - Introduction and elimination
-  - Decreasing scope
-  - Transformation by higher-order rewriting
+  - Introduce and eliminate quantifiers
+  - Decrease quantifier scope
+  - Transform quantifiers via higher-order rewriting
 
 - Assumption management
   - Organizing, e.g. adding, grouping, dropping when irrelevant
@@ -34,8 +33,7 @@
   - Also automatic in the background
 
 - Equation management
-  - Rewriting with equality laws
-  - Introducing and removing `T`
+  - Apply equality laws
   - bindEqn
   - applyBoth, applyToBoth
 
@@ -44,11 +42,9 @@
   - Convert a term to a function call (`{x. ... } <term>`)
 
 - Algebra-specific reasoning
-  - Isolating a variable
-  - Grouping terms
-  - Cancellation
-  - Solving simultaneous equations
-  - Converting to standard forms
+  - Convert to standard forms
+  - Group and ungroup terms
+  - Replace variables in simultaneous equations
 
 - Utilities
   - Look up a fact
