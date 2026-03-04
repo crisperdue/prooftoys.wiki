@@ -42,7 +42,7 @@
 
 - Functions / lambda / `{x. ... }`
   - Apply a function to argument(s), or
-  - Convert a term to a function call (`{x. ... } <term>`)
+  - Convert a term to function call form (`{x. ... } <term>`)
 
 - Algebra-specific reasoning
   - Convert to standard forms
