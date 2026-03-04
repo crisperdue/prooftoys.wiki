@@ -13,6 +13,8 @@
   - Bound variable renaming
 
 - Arranging and moving terms
+  - Move left, right, leftmost, rightmost
+  - Split conjunction
 
 - Combining steps
   - "And" introduction and friends (replaceT, replaceT0)
