@@ -10,6 +10,7 @@
   - User-specified substitution
   - Function application by substitution
   - Quantifier instantiation
+  - Bound variable renaming
 
 - Arranging and moving terms
 
