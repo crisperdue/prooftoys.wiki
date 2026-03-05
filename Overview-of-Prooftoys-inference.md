@@ -27,7 +27,7 @@
 
 - Quantifier management
   - Introduce and eliminate quantifiers
-  - Decrease quantifier scope
+  - Shrink quantifier scope
   - Transform quantifiers via higher-order rewriting
 
 - Assumption management
