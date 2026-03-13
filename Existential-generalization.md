@@ -8,16 +8,26 @@ And if the same subterm appears multiple times in the `p x` term,
 we can deduce different existential statements by replacing different
 sets of occurrences of the chosen terms in the `p x` part.
 
-The `witnessExists` rule is convenient for many situations, but
-here is a convenient way to build existential statements where the
-quantified variable appears in multiple places.
+To do this, select the term you would like to use as a witness for
+an existence statement.  It should be in the conclusion/main part of the step).
+In the menu choose the item for "existence by witness".
+This tactic chooses one way to use your term as a witness.
 
-First, add an assumption to your step, of the form `<var> = <term>`,
-where the `<var>` will become the bound variable of the new quantifier.
-Choose a name that does not appear anywhere in your step.
-Then in the `p x` term replace some number of occurrences of `<term>`
-with `<var>` using the replacement rule.
+Sometimes there can be numerous ways to use a term as a witness.  Consider for
+example the fact that `1 * 1 = 1`.  Here, `1` can witness five different
+existential statements:
 
-Finally add the existential quantifier.  After this, the `<var>` will
-not appear free outside your new assumption and you can remove
-the assumption. or hopefully Prooftoys will remove it for you.
+```
+exists {x. x * x = x}
+exists {x. 1 * x = x}
+exists {x. 1 * 1 = x}
+exists {x. x * 1 = x}
+exists {x. x * 1 = 1}
+```
+
+If this tactic does not do what you need, you can
+look in the "Other" menu for "extract lambda function", which lets you control
+the details.
+
+
+
