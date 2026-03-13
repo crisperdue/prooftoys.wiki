@@ -1,4 +1,4 @@
-# Prooftoys inferences
+# Overview of Prooftoys inference
 
 - Rewriting
   - Combines substitution and replacement
