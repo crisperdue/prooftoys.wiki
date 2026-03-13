@@ -1,3 +1,5 @@
+# Existential generalization
+
 The core fact for doing existential generalization is
 
     p x => exists p
@@ -28,6 +30,8 @@ exists {x. x * 1 = 1}
 If this tactic does not do what you need, you can
 look in the "Other" menu for "extract lambda function", which lets you control
 the details.
+
+# Reasoning under existential quantifiers
 
 
 
