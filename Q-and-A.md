@@ -1,6 +1,6 @@
 # Questions and answers about logic and Prooftoys in particular
 
-**Q:** How could I prove `∀ {a. R a => add2 (a + 1) = a + 3}`, given that `add2 = {a. a + 2}`?
+## How could I prove `∀ {a. R a => add2 (a + 1) = a + 3}`, given that `add2 = {a. a + 2}`?
 
 **A:** Great question.  Answer in two parts:
 
@@ -31,7 +31,7 @@
 
 <img width="332" height="300" alt="Screenshot 2026-02-22 at 16 53 07" src="https://github.com/user-attachments/assets/cdda5496-de64-4446-a9bc-8a507751ffee" />
 
-**Q:** How can I structure a mathematical proof by cases in Prooftoys?
+## How can I structure a mathematical proof by cases in Prooftoys?
 
 *Context:* For instance, it is true that `R x & R y & (x = 0 | y = 0) => x * y = 0`. How do we prove some conclusion `C` for both cases and merge them back to conclude the proof?
 
@@ -48,7 +48,7 @@ You can see here that `A` and `B` look more like `R x & R y & ... A` and
 like `R x` and `R y` from other assumptions so you don't have to deal with
 all of the details.
 
-**Q:** How about the full zero-product property, that  `R x & R y => (x * y = 0 == (x = 0 | y = 0))`?
+## How about the full zero-product property, that  `R x & R y => (x * y = 0 == (x = 0 | y = 0))`?
 
 This one builds on the previous example.
 
@@ -61,7 +61,8 @@ Indeed Prooftoys has a proof of this fact internally, and you can access it thro
 the "fact lookup" menu item.  (You can skip entering the `R x` and `R y` and just type `x * y = 0 == (x = 0 | y = 0)`.)
 Unfortunately, the current internal proof is not so well organized.
 
-**Q:** How do I formally prove that two functions (or sets) are strictly equal (Function Extensionality)?
+## How do I formally prove that two functions (or sets) are strictly equal (Function Extensionality)?
+
 *Context:* Suppose I define two functions: `double = {x. x + x}` and `timesTwo = {x. 2 * x}`. Since I can easily prove `x + x = 2 * x` algebraically, how do I "lift" that proof to conclude the absolute equality of the functions themselves: `double = timesTwo`?
 
 **A:** I'm so glad you asked. 😉
@@ -73,19 +74,21 @@ In Prooftoys the key to this is the fact that:
 It is one of the 5 axioms of Peter Andrews' system Q0, on which Prooftoys is based.
 This is the Q0 Axiom of Extensionality.
 
-**Q:** How do I rewrite or substitute an expression that is "trapped" inside a bound variable (like an `exists` or `forall`)?
+## How do I rewrite or substitute an expression that is "trapped" inside a bound variable (like an `exists` or `forall`)?
 
 **A:** You can't substitute for `x` if `x` is the bound variable, but in many cases `x` can be in the result
 of the substitution.  Many quantifier laws look like ` ... ∀{x. p x} ... `, and it is fine to substitute for `p`.
 You can substitute something like `{x. ... }` for `p` and apply the function to `x`, giving a result with `x`
 in it.
 
-**Q:** Suppose I have a working assumption like `exists {k. NN k & n = 2 * k + 1}`. I also independently proved the algebraic fact that `R k => 2 * k + 1 = (k + 1)^2 - k^2`. What is the most elegant "Prooftoys way" to substitute that algebraic identity inside the existential quantifier to get `exists {k. NN k & n = (k + 1)^2 - k^2}`?
+## How to reason under existential quantifiers?
+
+Suppose I have a working assumption like `exists {k. NN k & n = 2 * k + 1}`. I also independently proved the algebraic fact that `R k => 2 * k + 1 = (k + 1)^2 - k^2`. What is the most elegant "Prooftoys way" to substitute that algebraic identity inside the existential quantifier to get `exists {k. NN k & n = (k + 1)^2 - k^2}`?
 
 **A:** It looks like the logic supports this well, but the current user interface is useless to anyone but myself.
 To Be Determined.
 
-**Q:** Can I embed Latex in this wiki page?
+## Can I embed Latex in this wiki page?
 
 **A:** Yes, e.g.
 
