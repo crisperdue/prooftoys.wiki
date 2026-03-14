@@ -38,17 +38,21 @@ Works on terms
 
 ## Quantifier management
 
-- Introduce and eliminate quantifiers
+Mostly these operate on a selected term.
+
+- Introduce and eliminate quantifiers (step or term)
 - Shrink quantifier scope
 - Transform quantifiers via higher-order rewriting
 - Extract a lambda function
+- Derive existence from a witness
 
 For intro and elim, select a step. For others select a term to transform.
 
 ## Assumption management
 
 - Organizing, e.g. adding, grouping, dropping when irrelevant (term or terms)
-- Tactical, e.g. move into the conclusion (term)
+- Move into the conclusion (term or terms)
+- Apply an assumption (to a "zone")
 - Also automatic in the background
 
 ## Equation management
