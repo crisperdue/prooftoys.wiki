@@ -51,7 +51,7 @@ For intro and elim, select a step. For others select a term to transform.
 ## Assumption management
 
 - Organizing, e.g. adding, grouping, dropping when irrelevant (term or terms)
-- Move into the conclusion (term or terms)
+- Copy into the conclusion (term or terms)
 - Apply an assumption (to a "zone")
 - Also automatic in the background
 
