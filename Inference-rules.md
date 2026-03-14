@@ -1,4 +1,4 @@
-# Overview of Prooftoys inference
+# Overview of Prooftoys inference rules
 
 ## Rewriting
 
