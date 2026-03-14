@@ -1,64 +1,79 @@
 # Overview of Prooftoys inference
 
-- Rewriting
-  - Combines substitution and replacement
-  - Enables any fact or proof step to work like an inference rule
+## Rewriting
 
-- Tautologies and tautology instances
+- Combines substitution and replacement
+- Enables any fact or proof step to work like an inference rule
 
-- Substitution and renaming
-  - User-specified substitution
-  - Function application by substitution
-  - Quantifier instantiation
-  - Bound variable renaming
+## Tautologies and tautology instances
 
-- Arranging and moving terms
-  - Move left, right, leftmost, rightmost
-  - Split conjunction
+## Substitution and renaming
 
-- Combining steps
-  - "And" introduction and friends (replaceT, replaceT0)
+- User-specified substitution
+- Function application by substitution
+- Quantifier instantiation
+- Bound variable renaming
 
-- Forward reasoning
-  - Modus ponens and friends
+## Arranging and moving terms
 
-- Simplification
-  - Automatically applies certain rewrite rules
+- Move left, right, leftmost, rightmost
+- Split conjunction
 
-- Quantifier management
-  - Introduce and eliminate quantifiers
-  - Shrink quantifier scope
-  - Transform quantifiers via higher-order rewriting
+## Combining steps
 
-- Assumption management
-  - Organizing, e.g. adding, grouping, dropping when irrelevant
-  - Tactical, e.g. prep for forward reasoning
-  - Also automatic in the background
+- "And" introduction and friends (replaceT, replaceT0)
+- "Merging" steps
 
-- Equation management
-  - Apply equality laws
-  - bindEqn
-  - applyBoth, applyToBoth
+## Forward reasoning
 
-- Functions / lambda / `{x. ... }`
-  - Apply a function to argument(s), or
-  - Convert a term to function call form (`{x. ... } <term>`)
+- Modus ponens, "chaining" and friends
 
-- Algebra-specific reasoning
-  - Convert to standard forms
-  - Group and ungroup terms
-  - Replace variables in simultaneous equations
+## Simplification
 
-- Utilities
-  - Look up a fact
-  - Define a name
-  - Assert without proof
+- Automatically applies certain rewrite rules
 
-- Convenient combinations
-  - Cases
-  - Biconditionals, etc.
+## Quantifier management
 
-- Special situations
-  - Enter a proof goal statement (empty proof only)
-  - State an algebra problem
+- Introduce and eliminate quantifiers
+- Shrink quantifier scope
+- Transform quantifiers via higher-order rewriting
+
+## Assumption management
+
+- Organizing, e.g. adding, grouping, dropping when irrelevant
+- Tactical, e.g. prep for forward reasoning
+- Also automatic in the background
+
+## Equation management
+
+- Apply equality laws
+- bindEqn
+- applyBoth, applyToBoth
+
+## Functions / lambda / `{x. ... }`
+
+- Apply a function to argument(s), or
+- Convert a term to function call form (`{x. ... } <term>`)
+
+## Algebra-specific reasoning
+
+- Convert to standard forms
+- Group and ungroup terms
+- Replace variables in simultaneous equations
+
+## Utilities
+
+- Look up a fact
+- Define a name
+- Assert without proof
+
+## Convenient combinations
+
+- Cases
+- Biconditionals, etc.
+
+## Special situations
+
+- Enter a proof goal statement (empty proof only)
+- State an algebra problem
 
