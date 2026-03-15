@@ -1,8 +1,10 @@
 # Overview of Prooftoys inference rules
 
+The bullet items generally indicate a small group of inferences with similar style and/or purpose.  Remarks at the end of the item (in parentheses) are hints regarding what to select to activate the inference rule in the menus. If the inference intuitively operates on a certain unit, it is good to try selecting that unit.
+
 ## Rewriting
 
-Works on terms
+Works on terms (term to transform)
 
 - Combines substitution and replacement
 - Enables any fact or proof step to work like an inference rule
@@ -34,7 +36,7 @@ Works on terms
 
 ## Simplification
 
-- Automatically applies certain rewrite rules (select term as a zone to work in)
+- Automatically applies certain rewrite rules (select term as a zone of operation)
 
 ## Quantifier management
 
